@@ -15,6 +15,11 @@ import { bitemporalLedgerInstance } from './db_bitemporal.js';
 import { zeroTrustCoPlanningGateInstance } from './co_planning.js';
 import { mcpServerRouterInstance } from './mcp_server.js';
 
+// Import Blue Yonder Competitive Luminate Edge Layers
+import { luminateConvergenceEngineInstance } from './execution_convergence.js';
+import { digitalTwinInstance } from './digital_twin.js';
+import { cognitiveOptimizerInstance } from './cognitive_optimizer.js';
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
@@ -173,6 +178,32 @@ async function runTests() {
   
   const mcpQueryRes = await mcpServerRouterInstance.executeTool('meridian.query_stock', { sku: 'SKU-AP-BATTERY' });
   assert(mcpQueryRes.totalOnInstance > 0, `MCP executed query_stock successfully. Isolated ${mcpQueryRes.totalOnInstance} batteries inside SCM datastore.`);
+
+  // --- TEST PHASE 9: BLUE YONDER COGNITIVE CONVERGENCE & REAL-TIME DIGITAL TWIN ---
+  console.log("\n[Phase 9] Blue Yonder Luminate Competitive Verification");
+  
+  // 1. Digital Twin Synchronization Check
+  const twinReport = digitalTwinInstance.synchronizeAndEnrich();
+  assert(twinReport.success === true, "Digital Twin telemetry successfully integrated.");
+  assert(twinReport.dynamicAdjustments.length > 0, `Digital Twin dynamically adjusted ${twinReport.dynamicAdjustments.length} active logistical paths.`);
+
+  // 2. Planning + SCE Convergence Check (Luminate Edge)
+  const disruptionEvent = {
+    title: 'Typhoon Gaemi Maritime Shipping Blockage',
+    sku: 'SKU-AP-BATTERY',
+    nodeId: 'plant-austin'
+  };
+  const convergenceReport = luminateConvergenceEngineInstance.handleDisruptionEvent(disruptionEvent);
+  assert(convergenceReport.upstreamPlanningAdjustments.length > 0, "Luminate Convergence successfully recalculated upstream MRP lead-time protection coefficients.");
+  assert(convergenceReport.downstreamExecutionActions.some(a => a.system === 'TMS'), "Luminate Convergence successfully launched automatic freight spot-market auctions.");
+  assert(convergenceReport.downstreamExecutionActions.some(a => a.system === 'WMS'), "Luminate Convergence successfully scheduled warehouse picker overtime shifts.");
+  assert(convergenceReport.downstreamExecutionActions.some(a => a.system === 'OMS'), "Luminate Convergence successfully prioritized customer order allocation queues based on client tier.");
+
+  // 3. Cognitive Streaming Inventory Optimization
+  const cognitiveSummary = cognitiveOptimizerInstance.optimizeStreamingInventoryProfile();
+  assert(cognitiveSummary.processedSKUsCount > 0, `Cognitive Streaming Solver optimized inventory across all catalog item definitions.`);
+  const perf = cognitiveOptimizerInstance.getSystemPerformance();
+  assert(perf.averageLatencyMs < 100.0, `Cognitive Streaming Optimizer resolved reservations inside Blue Yonder enterprise SLA coordinates (${perf.averageLatencyMs}ms).`);
 
   console.log("\n==========================================");
   console.log("ALL ADVANCED SYSTEM METRICS OPERATING NOMINAL");

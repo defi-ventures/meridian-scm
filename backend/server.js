@@ -19,6 +19,9 @@ import { zeroTrustCoPlanningGateInstance } from './co_planning.js';
 import { mcpServerRouterInstance } from './mcp_server.js';
 import { concurrentPlanningEngineInstance } from './concurrent_engine.js';
 import { runLlmSolver } from './llm_solver.js';
+import { luminateConvergenceEngineInstance } from './execution_convergence.js';
+import { digitalTwinInstance } from './digital_twin.js';
+import { cognitiveOptimizerInstance } from './cognitive_optimizer.js';
 import {
   policyRagInstance,
   agentRegistryInstance,
@@ -699,6 +702,38 @@ app.post('/api/co-planning/prove-and-verify', (req, res) => {
   scmState.logAgentAction('Zero-Trust Cryptographic Gate', `Verified ZK-capacity proof for challenge ${challenge.challengeId}. Status: ${isValid ? 'VALID' : 'REJECTED'}.`, isValid ? 'info' : 'warning');
   
   res.json({ success: true, verified: isValid, proof });
+});
+
+// ==========================================
+// 10.10.B LUMINATE CONVERGENCE & DIGITAL TWIN APIS (BLUE YONDER COMPETITIVE LAYERS)
+// ==========================================
+app.get('/api/luminate/digital-twin/assets', (req, res) => {
+  res.json(digitalTwinInstance.getInTransitAssets());
+});
+
+app.get('/api/luminate/digital-twin/signals', (req, res) => {
+  res.json(digitalTwinInstance.getExternalSignals());
+});
+
+app.post('/api/luminate/digital-twin/sync', (req, res) => {
+  const syncResult = digitalTwinInstance.synchronizeAndEnrich();
+  res.json(syncResult);
+});
+
+app.post('/api/luminate/convergence/disruption', (req, res) => {
+  const { title, sku, nodeId } = req.body;
+  const disruption = { title, sku, nodeId };
+  const report = luminateConvergenceEngineInstance.handleDisruptionEvent(disruption);
+  res.json(report);
+});
+
+app.get('/api/luminate/cognitive/performance', (req, res) => {
+  res.json(cognitiveOptimizerInstance.getSystemPerformance());
+});
+
+app.post('/api/luminate/cognitive/optimize', (req, res) => {
+  const summary = cognitiveOptimizerInstance.optimizeStreamingInventoryProfile();
+  res.json(summary);
 });
 
 // ==========================================

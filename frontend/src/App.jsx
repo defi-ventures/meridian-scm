@@ -115,6 +115,18 @@ export default function App() {
   const [simAnomalyNodeId, setSimAnomalyNodeId] = useState('plant-austin');
   const [simAnomalyMessage, setSimAnomalyMessage] = useState('Weather alert: Extreme high-wind risk at Chile shipping port. Estimated 5-day delay on active shipments.');
 
+  // Blue Yonder Luminate Competitive states
+  const [luminateAssets, setLuminateAssets] = useState([]);
+  const [luminateSignals, setLuminateSignals] = useState({ weather: { activeTyphoons: [] }, geopolitical: { portCongestionDays: {} } });
+  const [luminatePerformance, setLuminatePerformance] = useState({ averageLatencyMs: 20, throughputReservationsPerSec: 15000, totalAPIRequestsProcessed: 10000000 });
+  const [luminateReport, setLuminateReport] = useState(null);
+  const [cognitiveLoading, setCognitiveLoading] = useState(false);
+  const [cognitiveResult, setCognitiveResult] = useState(null);
+
+  const [disruptTitle, setDisruptTitle] = useState('Ocean Container Delay');
+  const [disruptSku, setDisruptSku] = useState('SKU-AP-BATTERY');
+  const [disruptNodeId, setDisruptNodeId] = useState('plant-austin');
+
   // Auto-refresh interval
   useEffect(() => {
     fetchInitialData();
@@ -169,6 +181,9 @@ export default function App() {
       // Fetch Agent Swarm details
       fetchSwarmAgents();
       fetchSwarmPolicies();
+
+      // Fetch Luminate Dynamic Twin & Performance metrics
+      fetchLuminateData();
 
       // Integration Fabric
       fetchIntegrationData();
@@ -249,6 +264,62 @@ export default function App() {
       setSwarmPolicies(await res.json());
     } catch (err) {
       console.error('Error fetching swarm policies:', err);
+    }
+  };
+
+  const fetchLuminateData = async () => {
+    try {
+      const aRes = await fetch('/api/luminate/digital-twin/assets');
+      setLuminateAssets(await aRes.json());
+
+      const sRes = await fetch('/api/luminate/digital-twin/signals');
+      setLuminateSignals(await sRes.json());
+
+      const pRes = await fetch('/api/luminate/cognitive/performance');
+      setLuminatePerformance(await pRes.json());
+    } catch (err) {
+      console.error('Error fetching Blue Yonder competitive telemetry:', err);
+    }
+  };
+
+  const triggerDynamicTwinSync = async () => {
+    try {
+      const res = await fetch('/api/luminate/digital-twin/sync', { method: 'POST' });
+      const data = await res.json();
+      fetchInitialData();
+      alert(`Digital Twin telemetry synchronized! Registered ${data.dynamicAdjustments.length} dynamic lead-time and shipping cost adjustments.`);
+    } catch (err) {
+      console.error('Dynamic Twin synchronization error:', err);
+    }
+  };
+
+  const triggerCognitiveMEIO = async () => {
+    setCognitiveLoading(true);
+    try {
+      const res = await fetch('/api/luminate/cognitive/optimize', { method: 'POST' });
+      const data = await res.json();
+      setCognitiveResult(data);
+      fetchInitialData();
+    } catch (err) {
+      console.error('Cognitive Streaming Optimizer error:', err);
+    } finally {
+      setCognitiveLoading(false);
+    }
+  };
+
+  const handleTriggerLuminateDisruption = async (e) => {
+    e.preventDefault();
+    try {
+      const res = await fetch('/api/luminate/convergence/disruption', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ title: disruptTitle, sku: disruptSku, nodeId: disruptNodeId })
+      });
+      const data = await res.json();
+      setLuminateReport(data);
+      fetchInitialData();
+    } catch (err) {
+      console.error('Luminate convergence handling error:', err);
     }
   };
 
@@ -803,6 +874,16 @@ export default function App() {
             className={'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-mono transition-all ' + (activeTab === 'agent-swarm' ? 'bg-purple-500/10 text-purple-400 border-l-2 border-purple-400' : 'text-slate-400 hover:bg-slate-800/50')}>
             <Users className="h-4 w-4" />
             Agent Swarm Hub
+          </button>
+
+          <button 
+            onClick={() => {
+              setActiveTab('luminate-convergence');
+              fetchLuminateData();
+            }} 
+            className={'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-mono transition-all ' + (activeTab === 'luminate-convergence' ? 'bg-indigo-500/10 text-indigo-400 border-l-2 border-indigo-400' : 'text-slate-400 hover:bg-slate-800/50')}>
+            <Zap className="h-4 w-4 text-indigo-400 animate-pulse" />
+            Luminate Edge Core
           </button>
 
           <button 
@@ -2779,6 +2860,256 @@ export default function App() {
                     </div>
                   </div>
 
+                </div>
+
+              </div>
+            </div>
+          )}
+
+          {/* TAB 12.6: BLUE YONDER LUMINATE EDGE COMPETITIVE OVERLAY */}
+          {activeTab === 'agent-swarm' && (
+            <div className="hidden">Placeholder to anchor index alignment</div>
+          )}
+
+          {activeTab === 'luminate-convergence' && (
+            <div className="flex flex-col gap-8">
+              <div className="border-b border-slate-800 pb-4 flex justify-between items-center">
+                <div>
+                  <h1 className="text-2xl font-mono font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Luminate Edge Core & Real-Time Convergence</h1>
+                  <p className="text-sm text-slate-400 font-mono mt-1">Sovereign overlay bridging time-phased planning (MRP/SOP) with real-time Execution Systems (WMS/TMS/OMS).</p>
+                </div>
+                <div className="flex gap-2.5">
+                  <button 
+                    onClick={triggerDynamicTwinSync}
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-mono font-bold bg-cyan-500 hover:bg-cyan-400 text-slate-950 transition-all border border-cyan-500/20"
+                  >
+                    <RefreshCw className="h-4 w-4 animate-spin" />
+                    Sync Digital Twin Telematics
+                  </button>
+                  <button 
+                    onClick={triggerCognitiveMEIO}
+                    disabled={cognitiveLoading}
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-mono font-bold bg-indigo-600 hover:bg-indigo-500 text-slate-150 transition-all disabled:opacity-50"
+                  >
+                    {cognitiveLoading ? 'Running MEIO...' : 'Continuous Cognitive MEIO'}
+                  </button>
+                </div>
+              </div>
+
+              {/* THREE COLUMN PANELS */}
+              <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+                
+                {/* COLUMN 1: LIVE DIGITAL TWIN TOPOLOGY & TELEMETRY (col-span-5) */}
+                <div className="xl:col-span-5 flex flex-col gap-8">
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 flex flex-col gap-6">
+                    <div className="flex items-center gap-2 border-b border-slate-850 pb-2">
+                      <Globe className="h-5 w-5 text-indigo-400" />
+                      <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Dynamic Digital Twin Maps</h2>
+                    </div>
+
+                    {/* Telemetry Weather Signals */}
+                    <div className="bg-slate-950 border border-slate-900 rounded-xl p-4.5 font-mono text-xs flex flex-col gap-3">
+                      <span className="text-[10px] text-slate-500 uppercase font-bold tracking-widest block border-b border-slate-900 pb-1.5">Live Weather Telematics Feeds</span>
+                      {luminateSignals.weather?.activeTyphoons?.length === 0 ? (
+                        <div className="text-center text-slate-500 py-4">No critical storm systems affecting supply lanes.</div>
+                      ) : (
+                        luminateSignals.weather.activeTyphoons.map((storm, idx) => (
+                          <div key={idx} className="bg-indigo-950/20 border border-indigo-500/10 p-3 rounded-lg flex flex-col gap-1.5 border-l-2 border-l-indigo-400">
+                            <div className="flex justify-between items-center">
+                              <span className="font-bold text-slate-200">Typhoon: {storm.name} &bull; {storm.severity}</span>
+                              <span className="text-indigo-400 text-[9px] uppercase font-bold animate-pulse">ACTIVE FEED</span>
+                            </div>
+                            <p className="text-slate-400 text-[10px]">Speed: {storm.speedMph} mph | Direction: {storm.direction}</p>
+                            <div className="flex flex-wrap gap-1 mt-1">
+                              {storm.affectedLanes.map((ln, lIdx) => (
+                                <span key={lIdx} className="bg-slate-900 border border-slate-850 px-1.5 py-0.5 rounded text-[9px] text-indigo-300">
+                                  Storm lane: {ln}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+                        ))
+                      )}
+                    </div>
+
+                    {/* Geopolitical Port wait times */}
+                    <div className="bg-slate-950 border border-slate-900 rounded-xl p-4.5 font-mono text-xs flex flex-col gap-3">
+                      <span className="text-[10px] text-slate-500 uppercase font-bold tracking-widest block border-b border-slate-900 pb-2">Geopolitical Congestion Queues</span>
+                      <div className="flex flex-col gap-2">
+                        {Object.entries(luminateSignals.geopolitical.portCongestionDays || {}).map(([portName, delayDays]) => (
+                          <div key={portName} className="bg-slate-900 border border-slate-850 p-2.5 rounded-lg flex justify-between items-center">
+                            <span className="font-bold text-slate-300">{portName}</span>
+                            <span className="text-amber-500 font-bold">{delayDays} days delay</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* Telemetric coordinates */}
+                    <div className="bg-slate-950 border border-slate-900 rounded-xl p-4.5 font-mono text-xs flex flex-col gap-3">
+                      <span className="text-[10px] text-slate-500 uppercase font-bold tracking-widest block border-b border-slate-900 pb-2">Maritime Telematic Transponders</span>
+                      <div className="flex flex-col gap-3 max-h-[220px] overflow-y-auto pr-1">
+                        {luminateAssets.map(asset => (
+                          <div key={asset.id} className="bg-slate-900/50 border border-slate-850 p-3 rounded-lg flex justify-between items-start gap-3">
+                            <div>
+                              <span className="font-bold text-slate-200 block">{asset.name}</span>
+                              <span className="text-[10px] text-slate-400 block">Cargo SKU: {asset.sku} | Route: {asset.route}</span>
+                              <span className="text-[9px] text-slate-500 block mt-1">Coordinates: {asset.lat.toFixed(2)}&deg;N, {asset.lng.toFixed(2)}&deg;E | Speed: {asset.speedKnots} knots</span>
+                            </div>
+                            <span className="bg-cyan-950/40 border border-cyan-800/30 text-cyan-400 text-[9px] px-1.5 py-0.5 rounded font-bold uppercase shrink-0">
+                              {asset.status.toUpperCase()}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+                {/* COLUMN 2: PLANNING + EXECUTION SCE CONVERGENCE (col-span-4) */}
+                <div className="xl:col-span-4 flex flex-col gap-8">
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 flex flex-col gap-6">
+                    <div className="flex items-center gap-2 border-b border-slate-850 pb-2">
+                      <Zap className="h-5 w-5 text-cyan-400" />
+                      <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Execution Convergence Control</h2>
+                    </div>
+
+                    <form onSubmit={handleTriggerLuminateDisruption} className="flex flex-col gap-4 font-mono text-xs">
+                      <p className="text-[10px] text-slate-400 leading-relaxed">Inject shipping lane blockages. Luminate Convergence instantly recalibrates MRP replenishment parameters, tenders freight spot bids, and reschedules WMS warehouse labor shifts simultaneously.</p>
+                      
+                      <div className="flex flex-col gap-1">
+                        <span className="text-[9px] text-slate-500 uppercase font-bold">Disruption Event Name</span>
+                        <input 
+                          type="text"
+                          value={disruptTitle}
+                          onChange={(e) => setDisruptTitle(e.target.value)}
+                          required
+                          className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-cyan-400"
+                        />
+                      </div>
+
+                      <div className="grid grid-cols-2 gap-2">
+                        <div className="flex flex-col gap-1">
+                          <span className="text-[9px] text-slate-500 uppercase font-bold">Target SKU</span>
+                          <input 
+                            type="text"
+                            value={disruptSku}
+                            onChange={(e) => setDisruptSku(e.target.value)}
+                            required
+                            className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-cyan-400"
+                          />
+                        </div>
+                        <div className="flex flex-col gap-1">
+                          <span className="text-[9px] text-slate-500 uppercase font-bold">Warehouse Node</span>
+                          <input 
+                            type="text"
+                            value={disruptNodeId}
+                            onChange={(e) => setDisruptNodeId(e.target.value)}
+                            required
+                            className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-cyan-400"
+                          />
+                        </div>
+                      </div>
+
+                      <button 
+                        type="submit"
+                        className="w-full bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-black py-2.5 rounded-xl transition-all"
+                      >
+                        Commit E2E Convergence Run
+                      </button>
+                    </form>
+
+                    {/* Convergence Report Panel */}
+                    {luminateReport && (
+                      <div className="bg-slate-950 border border-cyan-500/10 rounded-xl p-4.5 font-mono text-[11px] flex flex-col gap-4">
+                        <div className="flex justify-between border-b border-slate-900 pb-1.5">
+                          <span className="font-bold text-cyan-400 uppercase text-[10px]">Convergence Summary Report</span>
+                          <span className="text-slate-500">ID: {luminateReport.id}</span>
+                        </div>
+                        
+                        <div className="flex flex-col gap-2">
+                          <span className="text-[9px] text-slate-500 uppercase font-bold">1. Upstream Planning Adjustments</span>
+                          {luminateReport.upstreamPlanningAdjustments.map((planMsg, idx) => (
+                            <p key={idx} className="text-slate-300 leading-relaxed pl-2.5 border-l border-cyan-500/40">{planMsg}</p>
+                          ))}
+                        </div>
+
+                        <div className="flex flex-col gap-2">
+                          <span className="text-[9px] text-slate-500 uppercase font-bold">2. Real-Time SCE Actions</span>
+                          {luminateReport.downstreamExecutionActions.map((act, idx) => (
+                            <div key={idx} className="bg-slate-900/60 border border-slate-850 p-2 rounded-lg flex flex-col gap-1">
+                              <span className="font-bold text-indigo-400 uppercase text-[9px]">{act.system} ACTION TRIGGERED</span>
+                              <p className="text-slate-400 text-[10px]">{act.message}</p>
+                            </div>
+                          ))}
+                        </div>
+
+                        <div className="border-t border-slate-900 pt-3 grid grid-cols-2 gap-4 text-center">
+                          <div>
+                            <span className="text-[9px] text-slate-500 block">Mitigation Landed Cost</span>
+                            <span className="font-bold text-emerald-400">${luminateReport.mitigationCost.toLocaleString()}</span>
+                          </div>
+                          <div>
+                            <span className="text-[9px] text-slate-500 block">TMS Auction Spot Rate</span>
+                            <span className="font-bold text-indigo-400">${luminateReport.spotBiddingRate.toLocaleString()}</span>
+                          </div>
+                        </div>
+                      </div>
+                    )}
+
+                  </div>
+                </div>
+
+                {/* COLUMN 3: REAL-TIME COGNITIVE SCALING METRICS (col-span-3) */}
+                <div className="xl:col-span-3 flex flex-col gap-8">
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6 flex flex-col gap-6">
+                    <div className="flex items-center gap-2 border-b border-slate-850 pb-2">
+                      <Cpu className="h-5 w-5 text-purple-400" />
+                      <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Sovereign Cognitive Scale</h2>
+                    </div>
+
+                    {/* Scale stats */}
+                    <div className="grid grid-cols-1 gap-4 font-mono">
+                      <div className="bg-slate-950 border border-slate-900 p-4 rounded-xl text-center">
+                        <span className="text-[10px] text-slate-500 block">ML Solvers Streaming Latency</span>
+                        <span className="font-black text-2xl text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400">
+                          {luminatePerformance.averageLatencyMs} ms
+                        </span>
+                      </div>
+                      <div className="bg-slate-950 border border-slate-900 p-4 rounded-xl text-center">
+                        <span className="text-[10px] text-slate-500 block">Streaming Reservations Throughput</span>
+                        <span className="font-black text-lg text-emerald-400">
+                          {luminatePerformance.throughputReservationsPerSec.toLocaleString()} res/sec
+                        </span>
+                      </div>
+                      <div className="bg-slate-950 border border-slate-900 p-4 rounded-xl text-center">
+                        <span className="text-[10px] text-slate-500 block">Total API Stream Iterations</span>
+                        <span className="font-black text-slate-300">
+                          {luminatePerformance.totalAPIRequestsProcessed.toLocaleString()}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Cognitive Optimizer Results */}
+                    {cognitiveResult && (
+                      <div className="bg-slate-950 border border-purple-500/20 rounded-xl p-4.5 font-mono text-[11px] flex flex-col gap-3">
+                        <span className="text-[9px] text-purple-400 uppercase font-bold tracking-widest block border-b border-slate-900 pb-1.5">Cognitive Recalibrations</span>
+                        <div className="flex flex-col gap-2 max-h-[220px] overflow-y-auto pr-1">
+                          {cognitiveResult.optimizations?.slice(0, 5).map((opt, oIdx) => (
+                            <div key={oIdx} className="bg-slate-900/40 border border-slate-850 p-2.5 rounded-lg flex flex-col gap-1">
+                              <span className="font-bold text-slate-200">{opt.sku}</span>
+                              <div className="flex justify-between items-center text-[10px]">
+                                <span className="text-slate-500">Optimized Safety Stock</span>
+                                <span className="text-emerald-400 font-bold">{opt.optimizedSafetyStock} units</span>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                  </div>
                 </div>
 
               </div>
