@@ -18,4 +18,6 @@ backend/db_store/overrideEvents.json
 .playwright-mcp/
 server_output.log
 server_start.log
+.understand-anything/
+
 

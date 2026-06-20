@@ -87,6 +87,34 @@ export default function App() {
   const [bitemporalEffective, setBitemporalEffective] = useState('');
   const [bitemporalHistory, setBitemporalHistory] = useState([]);
 
+  // Agent Swarm states
+  const [swarmAgents, setSwarmAgents] = useState([]);
+  const [swarmPolicies, setSwarmPolicies] = useState([]);
+  const [agentChatInput, setAgentChatInput] = useState('');
+  const [agentChatLogs, setAgentChatLogs] = useState([
+    { role: 'assistant', content: '### Welcome to the Natural Language Control Plane\n\nI am the lead **S&OP Orchestrator Agent**. Together with the **Sourcing, Inventory, and Logistics Agents**, we monitor the global network 24/7.\n\nYou can query live inventory levels, capacity metrics, or corporate policies. I will dynamically compile code to retrieve live states and render custom synthetic dashboards inside our chat.' }
+  ]);
+  const [agentChatLoading, setAgentChatLoading] = useState(false);
+
+  // New Agent creation states
+  const [newAgentName, setNewAgentName] = useState('');
+  const [newAgentDomain, setNewAgentDomain] = useState('inventory');
+  const [newAgentKpi, setNewAgentKpi] = useState('');
+  const [newAgentTools, setNewAgentTools] = useState('');
+  const [newAgentLimit, setNewAgentLimit] = useState(5000);
+
+  // New Policy creation states
+  const [newPolicyTitle, setNewPolicyTitle] = useState('');
+  const [newPolicyContent, setNewPolicyContent] = useState('');
+  const [newPolicyCategory, setNewPolicyCategory] = useState('logistics');
+  const [newPolicyTags, setNewPolicyTags] = useState('');
+
+  // Anomaly Simulation states
+  const [simAnomalyTitle, setSimAnomalyTitle] = useState('Weather Congestion Signal');
+  const [simAnomalySku, setSimAnomalySku] = useState('SUB-CELL-PACK');
+  const [simAnomalyNodeId, setSimAnomalyNodeId] = useState('plant-austin');
+  const [simAnomalyMessage, setSimAnomalyMessage] = useState('Weather alert: Extreme high-wind risk at Chile shipping port. Estimated 5-day delay on active shipments.');
+
   // Auto-refresh interval
   useEffect(() => {
     fetchInitialData();
@@ -137,6 +165,10 @@ export default function App() {
       fetchJobShopSchedule(jobShopRule);
       fetchBitemporalHistory(bitemporalEntityType, bitemporalAsOf, bitemporalEffective);
       fetchExceptionsAndRemediations();
+
+      // Fetch Agent Swarm details
+      fetchSwarmAgents();
+      fetchSwarmPolicies();
 
       // Integration Fabric
       fetchIntegrationData();
@@ -199,6 +231,143 @@ export default function App() {
       setExceptions(data);
     } catch (err) {
       console.error('Error fetching S&OP exceptions:', err);
+    }
+  };
+
+  const fetchSwarmAgents = async () => {
+    try {
+      const res = await fetch('/api/agent-swarm/agents');
+      setSwarmAgents(await res.json());
+    } catch (err) {
+      console.error('Error fetching swarm agents:', err);
+    }
+  };
+
+  const fetchSwarmPolicies = async () => {
+    try {
+      const res = await fetch('/api/agent-swarm/policies');
+      setSwarmPolicies(await res.json());
+    } catch (err) {
+      console.error('Error fetching swarm policies:', err);
+    }
+  };
+
+  const handleCreateSwarmAgent = async (e) => {
+    e.preventDefault();
+    try {
+      const res = await fetch('/api/agent-swarm/agents', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: newAgentName,
+          domain: newAgentDomain,
+          kpiTarget: newAgentKpi,
+          tools: newAgentTools.split(',').map(t => t.trim()).filter(Boolean),
+          autonomousLimit: newAgentLimit
+        })
+      });
+      if (res.ok) {
+        setNewAgentName('');
+        setNewAgentKpi('');
+        setNewAgentTools('');
+        setNewAgentLimit(5000);
+        fetchSwarmAgents();
+        fetchAgentLogs();
+      }
+    } catch (err) {
+      console.error('Error creating swarm agent:', err);
+    }
+  };
+
+  const handleDecommissionAgent = async (id) => {
+    if (!confirm('Are you sure you want to decommission this autonomous agent?')) return;
+    try {
+      const res = await fetch(`/api/agent-swarm/agents/${id}`, { method: 'DELETE' });
+      if (res.ok) {
+        fetchSwarmAgents();
+        fetchAgentLogs();
+      }
+    } catch (err) {
+      console.error('Error decommissioning agent:', err);
+    }
+  };
+
+  const handleCreateSwarmPolicy = async (e) => {
+    e.preventDefault();
+    try {
+      const res = await fetch('/api/agent-swarm/policies', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: newPolicyTitle,
+          content: newPolicyContent,
+          category: newPolicyCategory,
+          tags: newPolicyTags.split(',').map(t => t.trim()).filter(Boolean)
+        })
+      });
+      if (res.ok) {
+        setNewPolicyTitle('');
+        setNewPolicyContent('');
+        setNewPolicyTags('');
+        fetchSwarmPolicies();
+        fetchAgentLogs();
+      }
+    } catch (err) {
+      console.error('Error creating policy:', err);
+    }
+  };
+
+  const handleSimulateAnomaly = async (e) => {
+    e.preventDefault();
+    try {
+      const res = await fetch('/api/agent-swarm/simulate-anomaly', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: simAnomalyTitle,
+          sku: simAnomalySku,
+          nodeId: simAnomalyNodeId,
+          message: simAnomalyMessage
+        })
+      });
+      if (res.ok) {
+        alert('Disruption signal simulated successfully! Autonomous background sandboxes have been compiled and evaluated.');
+        fetchInitialData();
+      }
+    } catch (err) {
+      console.error('Error simulating anomaly:', err);
+    }
+  };
+
+  const handleAgentChatSubmit = async (e) => {
+    e.preventDefault();
+    if (!agentChatInput.trim()) return;
+
+    const userMsg = { role: 'user', content: agentChatInput };
+    setAgentChatLogs(prev => [...prev, userMsg]);
+    setAgentChatInput('');
+    setAgentChatLoading(true);
+
+    try {
+      const res = await fetch('/api/agent-swarm/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: userMsg.content })
+      });
+      const data = await res.json();
+      
+      setAgentChatLogs(prev => [...prev, {
+        role: 'assistant',
+        content: data.reply,
+        synthesizedView: data.synthesizedView,
+        reasoningLogs: data.reasoningLogs
+      }]);
+      fetchInitialData();
+    } catch (err) {
+      console.error('Agent chat error:', err);
+      setAgentChatLogs(prev => [...prev, { role: 'assistant', content: 'An error occurred during agent collaboration compilation.' }]);
+    } finally {
+      setAgentChatLoading(false);
     }
   };
 
@@ -623,6 +792,17 @@ export default function App() {
             className={'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-mono transition-all ' + (activeTab === 'exceptions' ? 'bg-rose-500/10 text-rose-400 border-l-2 border-rose-400' : 'text-slate-400 hover:bg-slate-800/50')}>
             <AlertTriangle className="h-4 w-4 animate-pulse text-rose-400" />
             Exception Control Tower
+          </button>
+
+          <button 
+            onClick={() => {
+              setActiveTab('agent-swarm');
+              fetchSwarmAgents();
+              fetchSwarmPolicies();
+            }} 
+            className={'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-mono transition-all ' + (activeTab === 'agent-swarm' ? 'bg-purple-500/10 text-purple-400 border-l-2 border-purple-400' : 'text-slate-400 hover:bg-slate-800/50')}>
+            <Users className="h-4 w-4" />
+            Agent Swarm Hub
           </button>
 
           <button 
@@ -2132,6 +2312,475 @@ export default function App() {
                     )}
                   </div>
                 </div>
+              </div>
+            </div>
+          )}
+
+          {/* TAB 12.5: AGENT SWARM HUB */}
+          {activeTab === 'agent-swarm' && (
+            <div className="flex flex-col gap-8">
+              <div className="border-b border-slate-800 pb-4 flex justify-between items-center">
+                <div>
+                  <h1 className="text-2xl font-mono font-black text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-indigo-400">Agent Swarm Orchestration Suite</h1>
+                  <p className="text-sm text-slate-400 font-mono mt-1">Autonomous ecosystem of specialized AI agents that proactively simulate, negotiate, and self-heal anomalies within strict symbolic guardrails.</p>
+                </div>
+                <div className="flex gap-2">
+                  <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-mono font-bold bg-purple-500/10 text-purple-400 border border-purple-500/20">
+                    <Users className="h-4 w-4" />
+                    {swarmAgents.length} Agents Online
+                  </span>
+                  <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-mono font-bold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                    <Shield className="h-4 w-4" />
+                    Symbolic Guardrails Active
+                  </span>
+                </div>
+              </div>
+
+              {/* THREE COLUMN INTEGRATED WORKSPACE */}
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                {/* COLUMN 1: SWARM REGISTRY & POLICIES (lg:col-span-4) */}
+                <div className="lg:col-span-4 flex flex-col gap-8">
+                  
+                  {/* Swarm Registry Panel */}
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6">
+                    <div className="flex items-center justify-between mb-4 border-b border-slate-850 pb-2">
+                      <div className="flex items-center gap-2">
+                        <Users className="h-5 w-5 text-purple-400" />
+                        <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Active AI Swarm</h2>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-col gap-4 max-h-[300px] overflow-y-auto pr-1 mb-6">
+                      {swarmAgents.map(agent => (
+                        <div key={agent.id} className="bg-slate-950 border border-slate-900 rounded-xl p-4 font-mono text-[11px] flex flex-col gap-2 relative">
+                          <button
+                            onClick={() => handleDecommissionAgent(agent.id)}
+                            className="absolute top-4 right-4 text-slate-500 hover:text-rose-400 transition-colors"
+                            title="Decommission Agent"
+                          >
+                            <X className="h-3.5 w-3.5" />
+                          </button>
+                          <div className="flex items-center gap-2">
+                            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span className="font-bold text-slate-200">{agent.name}</span>
+                            <span className="bg-purple-950/60 text-purple-400 text-[9px] px-1.5 py-0.5 rounded font-bold uppercase ml-auto">{agent.domain}</span>
+                          </div>
+                          <div className="text-slate-400 text-[10px]"><strong className="text-slate-500">Target KPI:</strong> {agent.kpiTarget}</div>
+                          <div className="text-slate-400 text-[10px]"><strong className="text-slate-500">Auto Limit:</strong> ${agent.autonomousLimit.toLocaleString()}</div>
+                          <div className="flex flex-wrap gap-1 mt-1">
+                            {agent.tools.map((tool, idx) => (
+                              <span key={idx} className="bg-slate-900 border border-slate-850 px-1.5 py-0.5 rounded text-[9px] text-indigo-300">
+                                {tool}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+
+                    {/* Semantic Instantiation Studio */}
+                    <form onSubmit={handleCreateSwarmAgent} className="border-t border-slate-850 pt-4 flex flex-col gap-3">
+                      <h3 className="text-xs font-mono font-bold text-slate-300 uppercase tracking-widest">Agent Instantiation Studio</h3>
+                      <input
+                        type="text"
+                        value={newAgentName}
+                        onChange={(e) => setNewAgentName(e.target.value)}
+                        placeholder="Agent Name (e.g., Sourcing Agent)"
+                        required
+                        className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                      />
+                      <div className="grid grid-cols-2 gap-2">
+                        <select
+                          value={newAgentDomain}
+                          onChange={(e) => setNewAgentDomain(e.target.value)}
+                          className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                        >
+                          <option value="sourcing">Sourcing</option>
+                          <option value="inventory">Inventory</option>
+                          <option value="logistics">Logistics</option>
+                        </select>
+                        <input
+                          type="number"
+                          value={newAgentLimit}
+                          onChange={(e) => setNewAgentLimit(e.target.value)}
+                          placeholder="Action Limit ($)"
+                          required
+                          className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                        />
+                      </div>
+                      <input
+                        type="text"
+                        value={newAgentKpi}
+                        onChange={(e) => setNewAgentKpi(e.target.value)}
+                        placeholder="KPI Target (e.g., Maximize OTIF)"
+                        required
+                        className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                      />
+                      <input
+                        type="text"
+                        value={newAgentTools}
+                        onChange={(e) => setNewAgentTools(e.target.value)}
+                        placeholder="Tools list, comma-separated"
+                        className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                      />
+                      <button
+                        type="submit"
+                        className="w-full bg-purple-600 hover:bg-purple-500 text-slate-950 font-mono font-black py-2 rounded text-xs transition-all"
+                      >
+                        Instantiate AI Agent
+                      </button>
+                    </form>
+                  </div>
+
+                  {/* Institutional Policy RAG Portal */}
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6">
+                    <div className="flex items-center gap-2 mb-4 border-b border-slate-850 pb-2">
+                      <Shield className="h-5 w-5 text-indigo-400" />
+                      <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Policy & SOP RAG Engine</h2>
+                    </div>
+
+                    <div className="flex flex-col gap-3 max-h-[220px] overflow-y-auto pr-1 mb-4">
+                      {swarmPolicies.map(pol => (
+                        <div key={pol.id} className="bg-slate-950 border border-slate-900 p-3 rounded-xl font-mono text-[11px] flex flex-col gap-1">
+                          <span className="font-bold text-slate-300">{pol.title}</span>
+                          <p className="text-slate-400 text-[10px] leading-relaxed line-clamp-2">{pol.content}</p>
+                          <div className="flex gap-2 mt-1">
+                            <span className="bg-indigo-950/60 text-indigo-400 text-[8px] px-1 py-0.5 rounded uppercase font-bold">{pol.category}</span>
+                            {pol.tags?.map((t, i) => (
+                              <span key={i} className="text-slate-500 text-[8px]">&bull; {t}</span>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+
+                    {/* Policy Creation Form */}
+                    <form onSubmit={handleCreateSwarmPolicy} className="border-t border-slate-850 pt-4 flex flex-col gap-2.5">
+                      <h4 className="text-xs font-mono font-bold text-slate-300 uppercase tracking-widest">Ingest SOP Document</h4>
+                      <input
+                        type="text"
+                        value={newPolicyTitle}
+                        onChange={(e) => setNewPolicyTitle(e.target.value)}
+                        placeholder="Document Title (SOP-X)"
+                        required
+                        className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                      />
+                      <textarea
+                        value={newPolicyContent}
+                        onChange={(e) => setNewPolicyContent(e.target.value)}
+                        placeholder="Policy text content/rules/SLAs..."
+                        rows="2"
+                        required
+                        className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500 resize-none"
+                      />
+                      <div className="grid grid-cols-2 gap-2">
+                        <select
+                          value={newPolicyCategory}
+                          onChange={(e) => setNewPolicyCategory(e.target.value)}
+                          className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                        >
+                          <option value="logistics">Logistics</option>
+                          <option value="customer-service">Customer SLA</option>
+                          <option value="sourcing">Sourcing</option>
+                          <option value="production">Production</option>
+                        </select>
+                        <input
+                          type="text"
+                          value={newPolicyTags}
+                          onChange={(e) => setNewPolicyTags(e.target.value)}
+                          placeholder="Tags, comma-sep"
+                          className="bg-slate-950 border border-slate-850 rounded px-3 py-1.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                        />
+                      </div>
+                      <button
+                        type="submit"
+                        className="w-full bg-indigo-600 hover:bg-indigo-500 text-slate-950 font-mono font-black py-2 rounded text-xs transition-all"
+                      >
+                        Ingest SOP and Embed to RAG
+                      </button>
+                    </form>
+                  </div>
+                </div>
+
+                {/* COLUMN 2: NATURAL LANGUAGE CONTROL PLANE (lg:col-span-5) */}
+                <div className="lg:col-span-5 flex flex-col gap-6 bg-slate-900/40 border border-slate-800 rounded-2xl p-6 h-[780px] justify-between">
+                  
+                  {/* Chat Header */}
+                  <div className="border-b border-slate-850 pb-3 flex items-center justify-between">
+                    <div className="flex items-center gap-2">
+                      <Cpu className="h-5 w-5 text-purple-400" />
+                      <div>
+                        <h2 className="text-sm font-mono font-bold text-slate-200">Sovereign Chat Plane</h2>
+                        <span className="text-[9px] text-slate-500 font-mono uppercase">Always-On Agent Mesh Collaboration</span>
+                      </div>
+                    </div>
+                    <span className="bg-emerald-950/40 border border-emerald-800/30 text-emerald-400 font-mono text-[9px] px-2.5 py-1 rounded">
+                      RECONCILIATION CO-PILOT
+                    </span>
+                  </div>
+
+                  {/* Chat Messages Viewport */}
+                  <div className="flex-1 overflow-y-auto py-4 flex flex-col gap-4 scrollbar-thin pr-1">
+                    {agentChatLogs.map((msg, idx) => (
+                      <div key={idx} className={`flex flex-col gap-2 max-w-[85%] ${msg.role === 'user' ? 'self-end items-end' : 'self-start'}`}>
+                        <div className={`p-3 rounded-2xl text-[11px] font-mono leading-relaxed ${msg.role === 'user' ? 'bg-purple-600 text-slate-950 rounded-tr-none' : 'bg-slate-950 border border-slate-900 text-slate-300 rounded-tl-none'}`}>
+                          
+                          {/* Markdown Simple Parsing */}
+                          {msg.content.split('\n\n').map((paragraph, pIdx) => {
+                            if (paragraph.startsWith('### ')) {
+                              return <h3 key={pIdx} className="font-bold text-purple-400 mt-2 mb-1 border-b border-slate-900 pb-1 text-xs">{paragraph.replace('### ', '')}</h3>;
+                            }
+                            if (paragraph.startsWith('* ')) {
+                              return (
+                                <ul key={pIdx} className="list-disc pl-4 flex flex-col gap-1 my-1.5">
+                                  {paragraph.split('\n').map((li, lIdx) => (
+                                    <li key={lIdx} className="text-[10px] text-slate-400">{li.replace('* ', '')}</li>
+                                  ))}
+                                </ul>
+                              );
+                            }
+                            return <p key={pIdx} className="mb-2 last:mb-0">{paragraph}</p>;
+                          })}
+
+                          {/* Chat Synthesized Data Viewport Panel (FR-1.2 Dynamic View Synthesis) */}
+                          {msg.synthesizedView && (
+                            <div className="mt-4 border-t border-slate-900 pt-3">
+                              <span className="text-[9px] uppercase font-bold text-purple-400 flex items-center gap-1.5 mb-2.5">
+                                <Activity className="h-3 w-3 animate-pulse" />
+                                DynView Synthesized: {msg.synthesizedView.title}
+                              </span>
+
+                              {/* STOCK SYNTHETIC VIEW */}
+                              {msg.synthesizedView.type === 'stock_chart' && (
+                                <div className="grid grid-cols-2 gap-2">
+                                  {msg.synthesizedView.data.map((st, sIdx) => (
+                                    <div key={sIdx} className="bg-slate-900 border border-slate-850 p-2 rounded-lg flex flex-col gap-1">
+                                      <span className="text-[9px] text-slate-500 font-bold truncate block">{st.nodeId.toUpperCase()}</span>
+                                      <div className="flex justify-between items-end">
+                                        <span className="text-slate-400 text-[10px]">On-hand</span>
+                                        <span className="text-cyan-400 font-bold">{st.quantity}</span>
+                                      </div>
+                                      <div className="flex justify-between items-end">
+                                        <span className="text-slate-500 text-[9px]">Reserved</span>
+                                        <span className="text-amber-500">{st.reserved}</span>
+                                      </div>
+                                      <div className="h-1 bg-slate-950 rounded mt-1 overflow-hidden">
+                                        <div className="h-full bg-cyan-400" style={{ width: `${Math.min(100, (st.quantity / st.safetyStock) * 100)}%` }}></div>
+                                      </div>
+                                    </div>
+                                  ))}
+                                </div>
+                              )}
+
+                              {/* CAPACITY SYNTHETIC VIEW */}
+                              {msg.synthesizedView.type === 'capacity_gauge' && (
+                                <div className="flex flex-col gap-2">
+                                  {msg.synthesizedView.data.map((wc, wIdx) => (
+                                    <div key={wIdx} className="bg-slate-900 border border-slate-850 p-2.5 rounded-lg flex flex-col gap-1">
+                                      <div className="flex justify-between items-center text-[10px]">
+                                        <span className="font-bold text-slate-300">{wc.name}</span>
+                                        <span className="text-purple-400 font-bold">{wc.capacity} hrs/wk</span>
+                                      </div>
+                                      <div className="flex justify-between items-center text-[9px] text-slate-500 mt-1">
+                                        <span>Machine Efficiency</span>
+                                        <span>{Math.round(wc.efficiency * 100)}%</span>
+                                      </div>
+                                      <div className="h-1.5 bg-slate-950 rounded mt-1 overflow-hidden">
+                                        <div className="h-full bg-purple-500" style={{ width: `${Math.round(wc.efficiency * 100)}%` }}></div>
+                                      </div>
+                                    </div>
+                                  ))}
+                                </div>
+                              )}
+
+                              {/* POLICIES RETRIEVED SYNTHETIC VIEW */}
+                              {msg.synthesizedView.type === 'policy_list' && (
+                                <div className="flex flex-col gap-2">
+                                  {msg.synthesizedView.data.slice(0, 3).map((po, pIdx) => (
+                                    <div key={pIdx} className="bg-slate-900 border border-slate-850 p-2.5 rounded-lg">
+                                      <div className="flex justify-between font-bold text-slate-300 mb-1 border-b border-slate-850 pb-1">
+                                        <span>{po.title}</span>
+                                        <span className="text-indigo-400 uppercase text-[8px]">{po.category}</span>
+                                      </div>
+                                      <p className="text-slate-400 leading-relaxed text-[10px]">{po.content}</p>
+                                    </div>
+                                  ))}
+                                </div>
+                              )}
+
+                              {/* EXCEPTIONS SYNTHETIC VIEW */}
+                              {msg.synthesizedView.type === 'exception_cards' && (
+                                <div className="flex flex-col gap-2">
+                                  {msg.synthesizedView.data.length === 0 ? (
+                                    <div className="text-center text-slate-500 text-[10px] py-4 bg-slate-900 rounded-lg">
+                                      No anomalies requiring simulation mitigation.
+                                    </div>
+                                  ) : (
+                                    msg.synthesizedView.data.map((ex, eIdx) => (
+                                      <div key={eIdx} className="bg-slate-900 border border-slate-850 p-2 rounded-lg flex justify-between items-center">
+                                        <div>
+                                          <span className="font-bold text-rose-400 block">{ex.title}</span>
+                                          <span className="text-slate-500 text-[9px] block">Location: {ex.nodeId} &bull; SKU: {ex.sku || 'BOM'}</span>
+                                        </div>
+                                        <span className="bg-slate-950 border border-slate-800 px-2 py-1 rounded text-slate-300 text-[10px]">
+                                          Cost: <strong className="text-rose-400">${ex.costImpact?.toLocaleString() || '1,500'}</strong>
+                                        </span>
+                                      </div>
+                                    ))
+                                  )}
+                                </div>
+                              )}
+
+                            </div>
+                          )}
+
+                        </div>
+
+                        {/* Reasoning Log Accordion underneath message */}
+                        {msg.reasoningLogs && msg.reasoningLogs.length > 0 && (
+                          <div className="bg-slate-950/60 border border-slate-900 rounded-xl p-3 w-full font-mono text-[9px] text-slate-500 flex flex-col gap-1">
+                            <div className="font-bold uppercase tracking-wider text-[8px] text-slate-600 mb-1 flex items-center gap-1">
+                              <Cpu className="h-2.5 w-2.5 animate-spin" />
+                              Swarm Collaboration Reasoning Trail
+                            </div>
+                            {msg.reasoningLogs.map((log, lIdx) => (
+                              <div key={lIdx} className="leading-relaxed">
+                                <strong className="text-purple-400/80">{log.agent}:</strong> {log.message}
+                              </div>
+                            ))}
+                          </div>
+                        )}
+
+                      </div>
+                    ))}
+                    {agentChatLoading && (
+                      <div className="self-start bg-slate-950 border border-slate-900 p-3 rounded-2xl rounded-tl-none max-w-[85%] font-mono text-[11px] text-slate-500 flex items-center gap-2">
+                        <RefreshCw className="h-3 w-3 animate-spin text-purple-400" />
+                        AI Agent Swarm composing consensus variables...
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Chat Input Bar */}
+                  <form onSubmit={handleAgentChatSubmit} className="flex gap-2.5 border-t border-slate-850 pt-3">
+                    <input
+                      type="text"
+                      value={agentChatInput}
+                      onChange={(e) => setAgentChatInput(e.target.value)}
+                      placeholder="Ask Orchestrator: 'Audit lithium stocks' or 'capacity load'..."
+                      className="flex-1 bg-slate-950 border border-slate-850 rounded-xl px-4 py-2.5 font-mono text-xs text-slate-200 focus:outline-none focus:border-purple-500"
+                    />
+                    <button
+                      type="submit"
+                      className="bg-purple-600 hover:bg-purple-500 text-slate-950 font-mono font-black px-4 py-2.5 rounded-xl transition-all"
+                    >
+                      <Send className="h-4 w-4" />
+                    </button>
+                  </form>
+                </div>
+
+                {/* COLUMN 3: ANOMALY SIMULATOR & RESOLUTION FEED (lg:col-span-3) */}
+                <div className="lg:col-span-3 flex flex-col gap-8">
+                  
+                  {/* Background Micro-Sandbox Simulator */}
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6">
+                    <div className="flex items-center gap-2 mb-4 border-b border-slate-850 pb-2">
+                      <Zap className="h-5 w-5 text-amber-400" />
+                      <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Shadow Sandbox Simulator</h2>
+                    </div>
+
+                    <form onSubmit={handleSimulateAnomaly} className="flex flex-col gap-3 font-mono text-xs">
+                      <p className="text-[10px] text-slate-400 leading-relaxed">Simulate a disruptive signal to test the autonomous multi-agent background sandboxing (Zero-Copy) and self-healing loop.</p>
+                      
+                      <div className="flex flex-col gap-1">
+                        <span className="text-[9px] text-slate-500 uppercase font-bold">Signal Trigger Title</span>
+                        <input
+                          type="text"
+                          value={simAnomalyTitle}
+                          onChange={(e) => setSimAnomalyTitle(e.target.value)}
+                          placeholder="e.g. Weather Delay Alert"
+                          required
+                          className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-purple-500"
+                        />
+                      </div>
+
+                      <div className="grid grid-cols-2 gap-2">
+                        <div className="flex flex-col gap-1">
+                          <span className="text-[9px] text-slate-500 uppercase font-bold">SKU Code</span>
+                          <input
+                            type="text"
+                            value={simAnomalySku}
+                            onChange={(e) => setSimAnomalySku(e.target.value)}
+                            placeholder="SUB-CELL-PACK"
+                            required
+                            className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-purple-500"
+                          />
+                        </div>
+                        <div className="flex flex-col gap-1">
+                          <span className="text-[9px] text-slate-500 uppercase font-bold">Facility Site</span>
+                          <input
+                            type="text"
+                            value={simAnomalyNodeId}
+                            onChange={(e) => setSimAnomalyNodeId(e.target.value)}
+                            placeholder="plant-austin"
+                            required
+                            className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-purple-500"
+                          />
+                        </div>
+                      </div>
+
+                      <div className="flex flex-col gap-1">
+                        <span className="text-[9px] text-slate-500 uppercase font-bold">Disruption Details</span>
+                        <textarea
+                          value={simAnomalyMessage}
+                          onChange={(e) => setSimAnomalyMessage(e.target.value)}
+                          placeholder="Carrier delayed by 5 days..."
+                          rows="2"
+                          required
+                          className="bg-slate-950 border border-slate-850 rounded px-2.5 py-1.5 text-slate-200 focus:outline-none focus:border-purple-500 resize-none"
+                        />
+                      </div>
+
+                      <button
+                        type="submit"
+                        className="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono font-black py-2 rounded text-xs transition-all flex items-center justify-center gap-1.5 mt-1"
+                      >
+                        <Zap className="h-4 w-4" />
+                        Trigger Shadow Sandbox
+                      </button>
+                    </form>
+                  </div>
+
+                  {/* Self-Healed Audits (Level 1) */}
+                  <div className="bg-slate-900/40 border border-slate-800 rounded-2xl p-6">
+                    <div className="flex items-center gap-2 mb-4 border-b border-slate-850 pb-2">
+                      <CheckCircle2 className="h-5 w-5 text-emerald-400" />
+                      <h2 className="text-sm font-mono font-bold uppercase tracking-wider text-slate-200">Self-Healed Feed (L1)</h2>
+                    </div>
+
+                    <div className="flex flex-col gap-3 max-h-[300px] overflow-y-auto pr-1">
+                      {exceptions.filter(e => e.governanceLevel === 1).length === 0 ? (
+                        <div className="text-center text-slate-500 font-mono text-[10px] py-8">
+                          No autonomous Level 1 actions executed yet.
+                        </div>
+                      ) : (
+                        exceptions.filter(e => e.governanceLevel === 1).map(exc => (
+                          <div key={exc.id} className="bg-slate-950 border border-slate-900 rounded-xl p-3 font-mono text-[10px] flex flex-col gap-1 border-l-2 border-l-emerald-500">
+                            <span className="font-bold text-slate-200">{exc.title}</span>
+                            <p className="text-slate-400 text-[9px] leading-relaxed">{exc.message}</p>
+                            <div className="flex justify-between items-center text-[8px] text-slate-500 mt-1">
+                              <span>COST: <strong className="text-emerald-400">${exc.costImpact}</strong></span>
+                              <span className="uppercase text-emerald-400 font-bold bg-emerald-950/60 px-1 rounded">SELF-HEALED</span>
+                            </div>
+                          </div>
+                        ))
+                      )}
+                    </div>
+                  </div>
+
+                </div>
+
               </div>
             </div>
           )}

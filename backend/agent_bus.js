@@ -1,6 +1,7 @@
 import { v4 as uuidv4 } from 'uuid';
 import { dbInstance } from './db.js';
 import { runMRP, optimizeSafetyStock } from './solvers.js';
+import { backgroundSandboxManagerInstance } from './agent_swarm.js';
 
 export class AgentMessageBus {
   constructor(scmState) {
@@ -31,10 +32,31 @@ export class AgentMessageBus {
 
   initializeRegistry() {
     // 1. Supplier Risk Agent Alerts
-    this.subscribe('SUPPLIER_DELAY', (data) => {
+    this.subscribe('SUPPLIER_DELAY', async (data) => {
       this.scmState?.logAgentAction('Supplier Risk Agent', `CRITICAL DISRUPTION: Supplier ${data.supplierId} reports shipment delay of ${data.delayDays} days for ${data.sku}.`, 'warning');
       
-      // Auto-delegate to Replenishment Agent to recalculate safety stock targets
+      // Proactively spin up a background shadow simulation sandbox for automated mitigation
+      try {
+        const anomalyEvent = {
+          id: `exc-auto-${uuidv4().substring(0, 6)}`,
+          title: `Supplier ${data.supplierId} Delay Alert`,
+          sku: data.sku,
+          nodeId: data.supplierId,
+          message: `Supplier ${data.supplierId} reports shipment delay of ${data.delayDays} days for ${data.sku}.`
+        };
+        
+        const exceptionResult = await backgroundSandboxManagerInstance.processAnomaly(anomalyEvent);
+        
+        this.scmState?.logAgentAction(
+          'Orchestrator Agent',
+          `Shadow simulation compiled. Governance Level: ${exceptionResult.governanceLevel} (${exceptionResult.status.toUpperCase()}). Cost: $${exceptionResult.costImpact}.`,
+          exceptionResult.governanceLevel === 1 ? 'success' : 'warning'
+        );
+      } catch (err) {
+        console.error('[AGENT-BUS] Shadow simulation error:', err);
+      }
+
+      // Also publish downstream recalculation for secondary subscribers
       this.publish('RECALCULATE_SAFETY_STOCK', {
         sku: data.sku,
         originReason: 'Supplier delay risk premium adjustment'

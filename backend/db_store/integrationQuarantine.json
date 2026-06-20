@@ -297,5 +297,20 @@
       "Discard payload"
     ],
     "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-ebb388",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 46,
+    "timestamp": "2026-06-20T22:01:53.884Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
   }
 ]

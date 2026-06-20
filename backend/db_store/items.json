@@ -41,8 +41,8 @@
     "type": "raw_material",
     "baseCost": 22000,
     "leadTimeDays": 19,
-    "safetyStock": 536298,
-    "reorderPoint": 667534
+    "safetyStock": 8.031420724714521e+37,
+    "reorderPoint": 9.996761684688885e+37
   },
   {
     "sku": "RM-COBALT-SULFATE",

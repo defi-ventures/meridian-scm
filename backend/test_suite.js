@@ -87,6 +87,9 @@ async function runTests() {
     delayDays: 5
   });
 
+  // Wait for async background agent operations and transactions to complete
+  await new Promise(resolve => setTimeout(resolve, 500));
+
   const finalPOCount = dbInstance.cache.purchaseOrders.length;
   const finalSagaCount = dbInstance.cache.integrationSagas.length;
 
@@ -176,10 +179,9 @@ async function runTests() {
   console.log("==========================================");
 }
 
-try {
-  runTests();
+runTests().then(() => {
   process.exit(0);
-} catch (err) {
+}).catch(err => {
   console.error("\n [FAIL] Audit failed with exception:", err.stack || err.message);
   process.exit(1);
-}
+});

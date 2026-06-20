@@ -1,0 +1,46 @@
+[
+  {
+    "id": "policy-sop-101",
+    "title": "SOP-101: Expedited Air Freight Governance",
+    "content": "Air freight requests must only be made for raw material supply deficits affecting active customer orders. Maximum single-shipment autonomous cost limit is $15,000. Shipments exceeding $15,000 must be sent for Level 2 Human Approval.",
+    "category": "logistics",
+    "tags": [
+      "air-freight",
+      "expediting",
+      "logistics"
+    ]
+  },
+  {
+    "id": "policy-sla-202",
+    "title": "SLA-202: North American Customer Service Commitments",
+    "content": "North American premium customer orders (e.g., cust-us-west, cust-us-east) require an On-Time In-Full (OTIF) service level of 98%. Delivery delays greater than 3 days represent contract breaches triggering penalty clauses of $10,000 per day.",
+    "category": "customer-service",
+    "tags": [
+      "SLA",
+      "OTIF",
+      "penalties"
+    ]
+  },
+  {
+    "id": "policy-msa-505",
+    "title": "MSA-505: Andean Lithium Contractual Lead Times",
+    "content": "Andean Lithium Corp is contractually required to ship within a 14-day lead time window. Delays due to local strikes or weather anomalies trigger a 5% unit price reduction for delayed quantities. Alternate sourcing from local US steel or European distributors is authorized if lead times drift beyond 25 days.",
+    "category": "sourcing",
+    "tags": [
+      "lithium",
+      "contracts",
+      "lead-times"
+    ]
+  },
+  {
+    "id": "policy-cap-303",
+    "title": "SOP-303: Factory Work Center Bounds",
+    "content": "Austin Gigafactory cannot exceed 140 hours per week of aggregate work-center workload to prevent machine failure and extreme labor overtime costs. Any proposed scheduled schedule exceeding 140 hours is structurally barred.",
+    "category": "production",
+    "tags": [
+      "capacity",
+      "overtime",
+      "bounds"
+    ]
+  }
+]

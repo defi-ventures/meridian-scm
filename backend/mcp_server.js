@@ -1,11 +1,13 @@
 import { dbInstance } from './db.js';
 import { runMRP, optimizeSafetyStock } from './solvers.js';
+import { DeterministicSymbolicGuardrails, policyRagInstance, agentNegotiationEngineInstance } from './agent_swarm.js';
 
 /**
  * Model Context Protocol (MCP) JSON-RPC Router for Meridian
  * 
- * Exposes Meridian's core solvers, inventory levels, and S&OP models as standardized MCP Tools
- * so that any MCP-compliant autonomous LLM agent can interrogate, analyze, and execute SCM strategies.
+ * Exposes Meridian's core solvers, inventory levels, policy engines, and exception logs
+ * as standardized MCP Tools so that OpenClaw, Hermes, Paperclip, or any MCP-compliant
+ * agentic orchestration platforms can seamlessly interoperate with our SCM engine.
  */
 export class McpServerRouter {
   constructor() {
@@ -21,7 +23,7 @@ export class McpServerRouter {
         parameters: {
           type: 'object',
           properties: {
-            sku: { type: 'string', description: 'Canoncial SKU to query (e.g., SKU-AP-BATTERY).' }
+            sku: { type: 'string', description: 'Canonical SKU to query (e.g., SKU-AP-BATTERY).' }
           },
           required: ['sku']
         }
@@ -35,6 +37,46 @@ export class McpServerRouter {
             applyDamping: { type: 'boolean', description: 'Enable stability damping filtering.' },
             nervousnessThreshold: { type: 'number', description: 'The nervousness filtering threshold quantity.' }
           }
+        }
+      },
+      {
+        name: 'meridian.get_exceptions',
+        description: 'Retrieves all active supply chain exceptions, their cost impact, governance level, and XAI audit logs.',
+        parameters: { type: 'object', properties: {} }
+      },
+      {
+        name: 'meridian.search_policy_rag',
+        description: 'Queries Meridian\'s RAG engine containing internal SOPs, contracts, and SLAs for compliance lookup.',
+        parameters: {
+          type: 'object',
+          properties: {
+            query: { type: 'string', description: 'Keyword or question to query (e.g., "Air freight limit" or "Lithium contract").' }
+          },
+          required: ['query']
+        }
+      },
+      {
+        name: 'meridian.propose_mitigation',
+        description: 'Enables external agents (OpenClaw, Hermes, Paperclip) to propose purchase orders or safety stock updates. Evaluates them against Symbolic Guardrails.',
+        parameters: {
+          type: 'object',
+          properties: {
+            actionType: { type: 'string', description: 'The action type: CREATE_PURCHASE_ORDER or ADJUST_SAFETY_STOCK or REALLOCATE_CAPACITY.' },
+            payload: { type: 'object', description: 'The JSON payload containing details for the proposed action.' }
+          },
+          required: ['actionType', 'payload']
+        }
+      },
+      {
+        name: 'meridian.trigger_agent_negotiation',
+        description: 'Triggers Meridian\'s autonomous multi-agent swarm negotiation flow for a specific SKU delay anomaly.',
+        parameters: {
+          type: 'object',
+          properties: {
+            sku: { type: 'string', description: 'SKU code.' },
+            message: { type: 'string', description: 'Sourcing delay or disruption message details.' }
+          },
+          required: ['sku', 'message']
         }
       }
     ];
@@ -59,7 +101,7 @@ export class McpServerRouter {
           content: [
             {
               type: 'text',
-              text: JSON.stringify(dbInstance.cache.nodes.slice(0, 10)) // return sliced sample to avoid payload overload
+              text: JSON.stringify(dbInstance.cache.nodes.slice(0, 15)) // return sample to prevent token blowup
             }
           ],
           totalNodes: dbInstance.cache.nodes.length
@@ -92,6 +134,72 @@ export class McpServerRouter {
             }
           ],
           ordersCount: result.plannedOrders.length
+        };
+      }
+
+      case 'meridian.get_exceptions': {
+        return {
+          content: [
+            {
+              type: 'text',
+              text: JSON.stringify(dbInstance.cache.exceptions)
+            }
+          ],
+          count: dbInstance.cache.exceptions.length
+        };
+      }
+
+      case 'meridian.search_policy_rag': {
+        const policies = policyRagInstance.search(args.query, 3);
+        return {
+          content: [
+            {
+              type: 'text',
+              text: JSON.stringify(policies)
+            }
+          ]
+        };
+      }
+
+      case 'meridian.propose_mitigation': {
+        const validation = DeterministicSymbolicGuardrails.validateAction(args.actionType, args.payload);
+        if (!validation.valid) {
+          return {
+            content: [
+              {
+                type: 'text',
+                text: `REJECTED: ${validation.reason}`
+              }
+            ],
+            approved: false,
+            reason: validation.reason
+          };
+        }
+        return {
+          content: [
+            {
+              type: 'text',
+              text: `APPROVED: Symbolic guardrails validated proposal. Ready to be committed under Level 2 approval.`
+            }
+          ],
+          approved: true
+        };
+      }
+
+      case 'meridian.trigger_agent_negotiation': {
+        const anomaly = { title: `External Agent Trigger: Sourcing delay on ${args.sku}`, sku: args.sku, message: args.message };
+        const result = await agentNegotiationEngineInstance.negotiateResolution(anomaly);
+        return {
+          content: [
+            {
+              type: 'text',
+              text: `Negotiation Completed. Created XAI markdown reasoning report. Audit ID: ${result.auditTrail.id}`
+            }
+          ],
+          auditId: result.auditTrail.id,
+          proposedActions: result.proposedActions,
+          netMarginDelta: result.auditTrail.financialImpact.netMarginDelta,
+          markdown: result.auditTrail.markdown
         };
       }
 

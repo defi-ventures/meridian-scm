@@ -1,0 +1,44 @@
+[
+  {
+    "id": "agent-sourcing",
+    "name": "Sourcing Agent",
+    "domain": "sourcing",
+    "kpiTarget": "Minimizing Procurement Cost",
+    "tools": [
+      "Supplier BOM Sourcing",
+      "Lead-time Drift Audit",
+      "Alternative Sourcing Evaluator"
+    ],
+    "autonomousLimit": 12000,
+    "status": "active",
+    "lastActive": "2026-06-20T21:45:34.888Z"
+  },
+  {
+    "id": "agent-inventory",
+    "name": "Inventory Agent",
+    "domain": "inventory",
+    "kpiTarget": "Maximizing OTIF / SKU Margin Elasticity",
+    "tools": [
+      "Safety Stock Recalculator",
+      "SKU Margin Analysis",
+      "Buffer Stock Assuror"
+    ],
+    "autonomousLimit": 5000,
+    "status": "active",
+    "lastActive": "2026-06-20T21:45:34.892Z"
+  },
+  {
+    "id": "agent-logistics",
+    "name": "Logistics Agent",
+    "domain": "logistics",
+    "kpiTarget": "Minimizing Transit Lead Time & Landed Cost",
+    "tools": [
+      "Ocean/Air Lane Dynamic Carrier Routing",
+      "Transit Time Predictor",
+      "Express Carrier Tendering"
+    ],
+    "autonomousLimit": 8000,
+    "status": "active",
+    "lastActive": "2026-06-20T21:45:34.892Z"
+  }
+]

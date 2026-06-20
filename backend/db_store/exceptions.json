@@ -1,1 +1,2953 @@
-[]
+[
+  {
+    "id": "exc-cap-733407",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 244433% during week starting 2026-06-15",
+    "details": "Required hours: 293440 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-98f6af",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 1390% during week starting 2026-06-22",
+    "details": "Required hours: 1788 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-e39d15",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 1140% during week starting 2026-06-29",
+    "details": "Required hours: 1488 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-d05cee",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 1093% during week starting 2026-07-06",
+    "details": "Required hours: 1432 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-5cacbd",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 1008% during week starting 2026-07-13",
+    "details": "Required hours: 1330 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-1ff562",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 911% during week starting 2026-07-20",
+    "details": "Required hours: 1213 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-e352de",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 824% during week starting 2026-07-27",
+    "details": "Required hours: 1109 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-53cd1f",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 63% during week starting 2026-08-03",
+    "details": "Required hours: 195 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-f5b446",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-austin",
+    "nodeName": "Battery Assembly Line Alpha",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Alpha by 49% during week starting 2026-08-10",
+    "details": "Required hours: 179 vs Available hours: 120.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-da2af8",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 3545% during week starting 2026-06-15",
+    "details": "Required hours: 2916 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-303504",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 2260% during week starting 2026-06-22",
+    "details": "Required hours: 1888 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-23e7a2",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 1864% during week starting 2026-06-29",
+    "details": "Required hours: 1571 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-6654b3",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 1789% during week starting 2026-07-06",
+    "details": "Required hours: 1511 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-c276b2",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 1655% during week starting 2026-07-13",
+    "details": "Required hours: 1404 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-a8ef4d",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 1500% during week starting 2026-07-20",
+    "details": "Required hours: 1280 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-9ca417",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 1363% during week starting 2026-07-27",
+    "details": "Required hours: 1170 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-ea3e27",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 158% during week starting 2026-08-03",
+    "details": "Required hours: 206 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-cap-46a33d",
+    "type": "capacity_violation",
+    "severity": "critical",
+    "nodeId": "wc-battery-assy-berlin",
+    "nodeName": "Battery Assembly Line Beta",
+    "title": "Line Capacity Bottleneck",
+    "message": "Capacity limit exceeded on Battery Assembly Line Beta by 135% during week starting 2026-08-10",
+    "details": "Required hours: 188 vs Available hours: 80.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-cap-1",
+        "label": "Option A: Route assembly overflow to Berlin Gigafactory",
+        "impactCode": "route_split",
+        "costImpact": 12000,
+        "leadTimeDeltaDays": 4,
+        "message": "Shifts battery orders to Europe. Adds $12,000 ocean freight but completely relieves Austin Line."
+      },
+      {
+        "id": "sol-cap-2",
+        "label": "Option B: Authorize Mechanical Labor Overtime Shifts",
+        "impactCode": "labor_overtime",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": 0,
+        "message": "Utilizes idle headcount inside labor pool. Premium cost of $4,500 with 0 days delay."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-8d2e0a",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Safety Stock Depletion: SKU-AP-BATTERY",
+    "message": "Safety stock for SKU-AP-BATTERY at plant-austin is depleted by 28% (Current: 180 vs Policy: 250).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-3f9a6d",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SUB-CELL-PACK",
+    "title": "Safety Stock Depletion: SUB-CELL-PACK",
+    "message": "Safety stock for SUB-CELL-PACK at plant-austin is depleted by 59% (Current: 450 vs Policy: 1104).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-0ce339",
+    "type": "stockout_risk",
+    "severity": "critical",
+    "nodeId": "plant-austin",
+    "sku": "RM-LITHIUM-HYDROXIDE",
+    "title": "Safety Stock Depletion: RM-LITHIUM-HYDROXIDE",
+    "message": "Safety stock for RM-LITHIUM-HYDROXIDE at plant-austin is depleted by 100% (Current: 42 vs Policy: 8.031420724714521e+37).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-7a9470",
+    "type": "stockout_risk",
+    "severity": "critical",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Safety Stock Depletion: SKU-AP-BATTERY",
+    "message": "Safety stock for SKU-AP-BATTERY at plant-berlin is depleted by 62% (Current: 95 vs Policy: 250).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-33c417",
+    "type": "stockout_risk",
+    "severity": "critical",
+    "nodeId": "plant-berlin",
+    "sku": "SUB-CELL-PACK",
+    "title": "Safety Stock Depletion: SUB-CELL-PACK",
+    "message": "Safety stock for SUB-CELL-PACK at plant-berlin is depleted by 89% (Current: 120 vs Policy: 1104).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-a631e4",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-AP-SERVER",
+    "title": "Safety Stock Depletion: SKU-AP-SERVER",
+    "message": "Safety stock for SKU-AP-SERVER at dc-lax is depleted by 44% (Current: 45 vs Policy: 80).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-1bb3ca",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Safety Stock Depletion: SKU-AP-BATTERY",
+    "message": "Safety stock for SKU-AP-BATTERY at dc-rotterdam is depleted by 44% (Current: 140 vs Policy: 250).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-cf140e",
+    "type": "stockout_risk",
+    "severity": "critical",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-AP-SERVER",
+    "title": "Safety Stock Depletion: SKU-AP-SERVER",
+    "message": "Safety stock for SKU-AP-SERVER at dc-rotterdam is depleted by 65% (Current: 28 vs Policy: 80).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-395aeb",
+    "type": "stockout_risk",
+    "severity": "critical",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Safety Stock Depletion: SKU-AP-BATTERY",
+    "message": "Safety stock for SKU-AP-BATTERY at dc-shanghai is depleted by 68% (Current: 80 vs Policy: 250).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-6d2280",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-00110",
+    "title": "Safety Stock Depletion: SKU-DYN-00110",
+    "message": "Safety stock for SKU-DYN-00110 at plant-austin is depleted by 8% (Current: 110 vs Policy: 120).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-3bc3cb",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-00111",
+    "title": "Safety Stock Depletion: SKU-DYN-00111",
+    "message": "Safety stock for SKU-DYN-00111 at plant-berlin is depleted by 2% (Current: 119 vs Policy: 121).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-daa0fe",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00122",
+    "title": "Safety Stock Depletion: SKU-DYN-00122",
+    "message": "Safety stock for SKU-DYN-00122 at dc-lax is depleted by 11% (Current: 118 vs Policy: 132).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-be4730",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-00128",
+    "title": "Safety Stock Depletion: SKU-DYN-00128",
+    "message": "Safety stock for SKU-DYN-00128 at dc-rotterdam is depleted by 12% (Current: 122 vs Policy: 138).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-8d99bc",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-00138",
+    "title": "Safety Stock Depletion: SKU-DYN-00138",
+    "message": "Safety stock for SKU-DYN-00138 at dc-rotterdam is depleted by 18% (Current: 122 vs Policy: 148).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-1be721",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-00139",
+    "title": "Safety Stock Depletion: SKU-DYN-00139",
+    "message": "Safety stock for SKU-DYN-00139 at dc-shanghai is depleted by 13% (Current: 130 vs Policy: 149).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-2f54f7",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00142",
+    "title": "Safety Stock Depletion: SKU-DYN-00142",
+    "message": "Safety stock for SKU-DYN-00142 at dc-lax is depleted by 16% (Current: 128 vs Policy: 152).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.029Z"
+  },
+  {
+    "id": "exc-stock-fc0ad5",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-00271",
+    "title": "Safety Stock Depletion: SKU-DYN-00271",
+    "message": "Safety stock for SKU-DYN-00271 at plant-berlin is depleted by 24% (Current: 100 vs Policy: 131).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-d318e8",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-00294",
+    "title": "Safety Stock Depletion: SKU-DYN-00294",
+    "message": "Safety stock for SKU-DYN-00294 at dc-shanghai is depleted by 28% (Current: 111 vs Policy: 154).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-10bd97",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00417",
+    "title": "Safety Stock Depletion: SKU-DYN-00417",
+    "message": "Safety stock for SKU-DYN-00417 at dc-lax is depleted by 13% (Current: 110 vs Policy: 127).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-b1eb44",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-00449",
+    "title": "Safety Stock Depletion: SKU-DYN-00449",
+    "message": "Safety stock for SKU-DYN-00449 at dc-shanghai is depleted by 16% (Current: 134 vs Policy: 159).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-7aea42",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00592",
+    "title": "Safety Stock Depletion: SKU-DYN-00592",
+    "message": "Safety stock for SKU-DYN-00592 at dc-lax is depleted by 30% (Current: 107 vs Policy: 152).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-d2fc03",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-00594",
+    "title": "Safety Stock Depletion: SKU-DYN-00594",
+    "message": "Safety stock for SKU-DYN-00594 at dc-shanghai is depleted by 31% (Current: 107 vs Policy: 154).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-b4d900",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-00598",
+    "title": "Safety Stock Depletion: SKU-DYN-00598",
+    "message": "Safety stock for SKU-DYN-00598 at dc-rotterdam is depleted by 1% (Current: 157 vs Policy: 158).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-2da123",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-00599",
+    "title": "Safety Stock Depletion: SKU-DYN-00599",
+    "message": "Safety stock for SKU-DYN-00599 at dc-shanghai is depleted by 11% (Current: 142 vs Policy: 159).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-e8a2a5",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-00696",
+    "title": "Safety Stock Depletion: SKU-DYN-00696",
+    "message": "Safety stock for SKU-DYN-00696 at plant-berlin is depleted by 1% (Current: 105 vs Policy: 106).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-a7b3ac",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00697",
+    "title": "Safety Stock Depletion: SKU-DYN-00697",
+    "message": "Safety stock for SKU-DYN-00697 at dc-lax is depleted by 7% (Current: 100 vs Policy: 107).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.030Z"
+  },
+  {
+    "id": "exc-stock-c9688f",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-00708",
+    "title": "Safety Stock Depletion: SKU-DYN-00708",
+    "message": "Safety stock for SKU-DYN-00708 at dc-rotterdam is depleted by 6% (Current: 111 vs Policy: 118).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.031Z"
+  },
+  {
+    "id": "exc-stock-05077f",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-00714",
+    "title": "Safety Stock Depletion: SKU-DYN-00714",
+    "message": "Safety stock for SKU-DYN-00714 at dc-shanghai is depleted by 1% (Current: 123 vs Policy: 124).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.031Z"
+  },
+  {
+    "id": "exc-stock-fc6d57",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-00731",
+    "title": "Safety Stock Depletion: SKU-DYN-00731",
+    "message": "Safety stock for SKU-DYN-00731 at plant-berlin is depleted by 18% (Current: 116 vs Policy: 141).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.031Z"
+  },
+  {
+    "id": "exc-stock-dd97ed",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-00736",
+    "title": "Safety Stock Depletion: SKU-DYN-00736",
+    "message": "Safety stock for SKU-DYN-00736 at plant-berlin is depleted by 10% (Current: 132 vs Policy: 146).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.031Z"
+  },
+  {
+    "id": "exc-stock-ff58cc",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00742",
+    "title": "Safety Stock Depletion: SKU-DYN-00742",
+    "message": "Safety stock for SKU-DYN-00742 at dc-lax is depleted by 5% (Current: 145 vs Policy: 152).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.031Z"
+  },
+  {
+    "id": "exc-stock-aa8f8e",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-00877",
+    "title": "Safety Stock Depletion: SKU-DYN-00877",
+    "message": "Safety stock for SKU-DYN-00877 at dc-lax is depleted by 21% (Current: 108 vs Policy: 137).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.031Z"
+  },
+  {
+    "id": "exc-stock-66ca71",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01029",
+    "title": "Safety Stock Depletion: SKU-DYN-01029",
+    "message": "Safety stock for SKU-DYN-01029 at dc-shanghai is depleted by 17% (Current: 116 vs Policy: 139).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.032Z"
+  },
+  {
+    "id": "exc-stock-ce6bf0",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-01045",
+    "title": "Safety Stock Depletion: SKU-DYN-01045",
+    "message": "Safety stock for SKU-DYN-01045 at plant-austin is depleted by 20% (Current: 124 vs Policy: 155).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.032Z"
+  },
+  {
+    "id": "exc-stock-4f0efc",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01159",
+    "title": "Safety Stock Depletion: SKU-DYN-01159",
+    "message": "Safety stock for SKU-DYN-01159 at dc-shanghai is depleted by 14% (Current: 102 vs Policy: 119).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.033Z"
+  },
+  {
+    "id": "exc-stock-7f7d5f",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01189",
+    "title": "Safety Stock Depletion: SKU-DYN-01189",
+    "message": "Safety stock for SKU-DYN-01189 at dc-shanghai is depleted by 9% (Current: 136 vs Policy: 149).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.033Z"
+  },
+  {
+    "id": "exc-stock-1ad344",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-01190",
+    "title": "Safety Stock Depletion: SKU-DYN-01190",
+    "message": "Safety stock for SKU-DYN-01190 at plant-austin is depleted by 21% (Current: 118 vs Policy: 150).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.033Z"
+  },
+  {
+    "id": "exc-stock-a60fe5",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01199",
+    "title": "Safety Stock Depletion: SKU-DYN-01199",
+    "message": "Safety stock for SKU-DYN-01199 at dc-shanghai is depleted by 3% (Current: 154 vs Policy: 159).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.033Z"
+  },
+  {
+    "id": "exc-stock-9842f0",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01314",
+    "title": "Safety Stock Depletion: SKU-DYN-01314",
+    "message": "Safety stock for SKU-DYN-01314 at dc-shanghai is depleted by 19% (Current: 100 vs Policy: 124).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.034Z"
+  },
+  {
+    "id": "exc-stock-e5ec97",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-01471",
+    "title": "Safety Stock Depletion: SKU-DYN-01471",
+    "message": "Safety stock for SKU-DYN-01471 at plant-berlin is depleted by 3% (Current: 127 vs Policy: 131).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.035Z"
+  },
+  {
+    "id": "exc-stock-82d1b6",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-01478",
+    "title": "Safety Stock Depletion: SKU-DYN-01478",
+    "message": "Safety stock for SKU-DYN-01478 at dc-rotterdam is depleted by 7% (Current: 128 vs Policy: 138).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.035Z"
+  },
+  {
+    "id": "exc-stock-099895",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01484",
+    "title": "Safety Stock Depletion: SKU-DYN-01484",
+    "message": "Safety stock for SKU-DYN-01484 at dc-shanghai is depleted by 18% (Current: 118 vs Policy: 144).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.035Z"
+  },
+  {
+    "id": "exc-stock-1afe6d",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-01490",
+    "title": "Safety Stock Depletion: SKU-DYN-01490",
+    "message": "Safety stock for SKU-DYN-01490 at plant-austin is depleted by 2% (Current: 147 vs Policy: 150).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.035Z"
+  },
+  {
+    "id": "exc-stock-031e57",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-01491",
+    "title": "Safety Stock Depletion: SKU-DYN-01491",
+    "message": "Safety stock for SKU-DYN-01491 at plant-berlin is depleted by 29% (Current: 107 vs Policy: 151).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.035Z"
+  },
+  {
+    "id": "exc-stock-ef30fe",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01594",
+    "title": "Safety Stock Depletion: SKU-DYN-01594",
+    "message": "Safety stock for SKU-DYN-01594 at dc-shanghai is depleted by 4% (Current: 100 vs Policy: 104).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.035Z"
+  },
+  {
+    "id": "exc-stock-f04e60",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-01607",
+    "title": "Safety Stock Depletion: SKU-DYN-01607",
+    "message": "Safety stock for SKU-DYN-01607 at dc-lax is depleted by 9% (Current: 106 vs Policy: 117).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.036Z"
+  },
+  {
+    "id": "exc-stock-7f77a0",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01614",
+    "title": "Safety Stock Depletion: SKU-DYN-01614",
+    "message": "Safety stock for SKU-DYN-01614 at dc-shanghai is depleted by 11% (Current: 110 vs Policy: 124).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.036Z"
+  },
+  {
+    "id": "exc-stock-3ec781",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-01753",
+    "title": "Safety Stock Depletion: SKU-DYN-01753",
+    "message": "Safety stock for SKU-DYN-01753 at dc-rotterdam is depleted by 11% (Current: 101 vs Policy: 113).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.037Z"
+  },
+  {
+    "id": "exc-stock-40212d",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-01761",
+    "title": "Safety Stock Depletion: SKU-DYN-01761",
+    "message": "Safety stock for SKU-DYN-01761 at plant-berlin is depleted by 7% (Current: 112 vs Policy: 121).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.037Z"
+  },
+  {
+    "id": "exc-stock-abeb83",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-01778",
+    "title": "Safety Stock Depletion: SKU-DYN-01778",
+    "message": "Safety stock for SKU-DYN-01778 at dc-rotterdam is depleted by 1% (Current: 136 vs Policy: 138).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.037Z"
+  },
+  {
+    "id": "exc-stock-cad670",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-01904",
+    "title": "Safety Stock Depletion: SKU-DYN-01904",
+    "message": "Safety stock for SKU-DYN-01904 at dc-shanghai is depleted by 9% (Current: 104 vs Policy: 114).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.038Z"
+  },
+  {
+    "id": "exc-stock-eeaefc",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-01907",
+    "title": "Safety Stock Depletion: SKU-DYN-01907",
+    "message": "Safety stock for SKU-DYN-01907 at dc-lax is depleted by 7% (Current: 109 vs Policy: 117).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.038Z"
+  },
+  {
+    "id": "exc-stock-c3a50c",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-01920",
+    "title": "Safety Stock Depletion: SKU-DYN-01920",
+    "message": "Safety stock for SKU-DYN-01920 at plant-austin is depleted by 22% (Current: 101 vs Policy: 130).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.038Z"
+  },
+  {
+    "id": "exc-stock-30a047",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-01940",
+    "title": "Safety Stock Depletion: SKU-DYN-01940",
+    "message": "Safety stock for SKU-DYN-01940 at plant-austin is depleted by 17% (Current: 125 vs Policy: 150).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.038Z"
+  },
+  {
+    "id": "exc-stock-d891ae",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-01947",
+    "title": "Safety Stock Depletion: SKU-DYN-01947",
+    "message": "Safety stock for SKU-DYN-01947 at dc-lax is depleted by 18% (Current: 129 vs Policy: 157).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.038Z"
+  },
+  {
+    "id": "exc-stock-116948",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-02052",
+    "title": "Safety Stock Depletion: SKU-DYN-02052",
+    "message": "Safety stock for SKU-DYN-02052 at dc-lax is depleted by 3% (Current: 109 vs Policy: 112).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.039Z"
+  },
+  {
+    "id": "exc-stock-9e814a",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-02066",
+    "title": "Safety Stock Depletion: SKU-DYN-02066",
+    "message": "Safety stock for SKU-DYN-02066 at plant-berlin is depleted by 2% (Current: 124 vs Policy: 126).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.039Z"
+  },
+  {
+    "id": "exc-stock-1772a1",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-02070",
+    "title": "Safety Stock Depletion: SKU-DYN-02070",
+    "message": "Safety stock for SKU-DYN-02070 at plant-austin is depleted by 3% (Current: 126 vs Policy: 130).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.039Z"
+  },
+  {
+    "id": "exc-stock-0bd94d",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-02088",
+    "title": "Safety Stock Depletion: SKU-DYN-02088",
+    "message": "Safety stock for SKU-DYN-02088 at dc-rotterdam is depleted by 29% (Current: 105 vs Policy: 148).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.040Z"
+  },
+  {
+    "id": "exc-stock-3bd624",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-02225",
+    "title": "Safety Stock Depletion: SKU-DYN-02225",
+    "message": "Safety stock for SKU-DYN-02225 at plant-austin is depleted by 6% (Current: 127 vs Policy: 135).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.041Z"
+  },
+  {
+    "id": "exc-stock-738b2e",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-02238",
+    "title": "Safety Stock Depletion: SKU-DYN-02238",
+    "message": "Safety stock for SKU-DYN-02238 at dc-rotterdam is depleted by 26% (Current: 109 vs Policy: 148).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.041Z"
+  },
+  {
+    "id": "exc-stock-f3ac28",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-02240",
+    "title": "Safety Stock Depletion: SKU-DYN-02240",
+    "message": "Safety stock for SKU-DYN-02240 at plant-austin is depleted by 21% (Current: 119 vs Policy: 150).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.041Z"
+  },
+  {
+    "id": "exc-stock-4a33bf",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-02243",
+    "title": "Safety Stock Depletion: SKU-DYN-02243",
+    "message": "Safety stock for SKU-DYN-02243 at dc-rotterdam is depleted by 35% (Current: 100 vs Policy: 153).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.041Z"
+  },
+  {
+    "id": "exc-stock-68dae4",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-02248",
+    "title": "Safety Stock Depletion: SKU-DYN-02248",
+    "message": "Safety stock for SKU-DYN-02248 at dc-rotterdam is depleted by 1% (Current: 156 vs Policy: 158).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.041Z"
+  },
+  {
+    "id": "exc-stock-d56818",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-02352",
+    "title": "Safety Stock Depletion: SKU-DYN-02352",
+    "message": "Safety stock for SKU-DYN-02352 at dc-lax is depleted by 6% (Current: 105 vs Policy: 112).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.042Z"
+  },
+  {
+    "id": "exc-stock-5dd50c",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-02359",
+    "title": "Safety Stock Depletion: SKU-DYN-02359",
+    "message": "Safety stock for SKU-DYN-02359 at dc-shanghai is depleted by 11% (Current: 106 vs Policy: 119).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.042Z"
+  },
+  {
+    "id": "exc-stock-89ab2d",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-02392",
+    "title": "Safety Stock Depletion: SKU-DYN-02392",
+    "message": "Safety stock for SKU-DYN-02392 at dc-lax is depleted by 24% (Current: 116 vs Policy: 152).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.043Z"
+  },
+  {
+    "id": "exc-stock-aa9710",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-02520",
+    "title": "Safety Stock Depletion: SKU-DYN-02520",
+    "message": "Safety stock for SKU-DYN-02520 at plant-austin is depleted by 11% (Current: 116 vs Policy: 130).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.044Z"
+  },
+  {
+    "id": "exc-stock-5b938d",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-02533",
+    "title": "Safety Stock Depletion: SKU-DYN-02533",
+    "message": "Safety stock for SKU-DYN-02533 at dc-rotterdam is depleted by 6% (Current: 134 vs Policy: 143).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.044Z"
+  },
+  {
+    "id": "exc-stock-09eb23",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-02685",
+    "title": "Safety Stock Depletion: SKU-DYN-02685",
+    "message": "Safety stock for SKU-DYN-02685 at plant-austin is depleted by 12% (Current: 128 vs Policy: 145).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.046Z"
+  },
+  {
+    "id": "exc-stock-8e6fa5",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-02686",
+    "title": "Safety Stock Depletion: SKU-DYN-02686",
+    "message": "Safety stock for SKU-DYN-02686 at plant-berlin is depleted by 10% (Current: 131 vs Policy: 146).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.046Z"
+  },
+  {
+    "id": "exc-stock-3e9c76",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-rotterdam",
+    "sku": "SKU-DYN-02798",
+    "title": "Safety Stock Depletion: SKU-DYN-02798",
+    "message": "Safety stock for SKU-DYN-02798 at dc-rotterdam is depleted by 7% (Current: 100 vs Policy: 108).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.047Z"
+  },
+  {
+    "id": "exc-stock-b1bbb9",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-austin",
+    "sku": "SKU-DYN-02845",
+    "title": "Safety Stock Depletion: SKU-DYN-02845",
+    "message": "Safety stock for SKU-DYN-02845 at plant-austin is depleted by 19% (Current: 125 vs Policy: 155).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.048Z"
+  },
+  {
+    "id": "exc-stock-d091fd",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-02849",
+    "title": "Safety Stock Depletion: SKU-DYN-02849",
+    "message": "Safety stock for SKU-DYN-02849 at dc-shanghai is depleted by 13% (Current: 138 vs Policy: 159).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.048Z"
+  },
+  {
+    "id": "exc-stock-62232c",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-lax",
+    "sku": "SKU-DYN-02947",
+    "title": "Safety Stock Depletion: SKU-DYN-02947",
+    "message": "Safety stock for SKU-DYN-02947 at dc-lax is depleted by 6% (Current: 101 vs Policy: 107).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.049Z"
+  },
+  {
+    "id": "exc-stock-581012",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-02961",
+    "title": "Safety Stock Depletion: SKU-DYN-02961",
+    "message": "Safety stock for SKU-DYN-02961 at plant-berlin is depleted by 2% (Current: 119 vs Policy: 121).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-stock-62cee5",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "dc-shanghai",
+    "sku": "SKU-DYN-02984",
+    "title": "Safety Stock Depletion: SKU-DYN-02984",
+    "message": "Safety stock for SKU-DYN-02984 at dc-shanghai is depleted by 2% (Current: 141 vs Policy: 144).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-stock-cc1d78",
+    "type": "stockout_risk",
+    "severity": "warning",
+    "nodeId": "plant-berlin",
+    "sku": "SKU-DYN-02991",
+    "title": "Safety Stock Depletion: SKU-DYN-02991",
+    "message": "Safety stock for SKU-DYN-02991 at plant-berlin is depleted by 29% (Current: 107 vs Policy: 151).",
+    "details": "Triggers higher potential delivery delays for downstream customer orders.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-stock-1",
+        "label": "Option A: Trigger Zero-Trust Co-Planning with Supplier to accelerate PO",
+        "impactCode": "zk_expedite",
+        "costImpact": 1500,
+        "leadTimeDeltaDays": -4,
+        "message": "Verifies supplier capacity signature via co-planning gate and expedites PO delivery."
+      },
+      {
+        "id": "sol-stock-2",
+        "label": "Option B: Source replacement components on local spot market",
+        "impactCode": "spot_buy",
+        "costImpact": 18000,
+        "leadTimeDeltaDays": -7,
+        "message": "Instant local purchase avoids production line stoppages. Surcharge of +$18,000 applied."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-order-03c050",
+    "type": "delivery_delay_risk",
+    "severity": "critical",
+    "nodeId": "cust-us-west",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Late Customer Order Commitment Risk",
+    "message": "Order co-101 for SKU-AP-BATTERY promise date (2026-06-25) is inside typical manufacturing lead time of 14 days.",
+    "details": "Earliest feasible production completion date is 2026-07-04.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-order-1",
+        "label": "Option A: Expedite inbound component components via Air Freight",
+        "impactCode": "air_expedite",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": -3,
+        "message": "Cuts component delivery cycle, shifting completion date forward to meet original promise."
+      },
+      {
+        "id": "sol-order-2",
+        "label": "Option B: Proactively reschedule order delivery with customer",
+        "impactCode": "reschedule",
+        "costImpact": 0,
+        "leadTimeDeltaDays": 5,
+        "message": "Updates promise date with 0 additional cost but results in slight service level penalty."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-order-05829f",
+    "type": "delivery_delay_risk",
+    "severity": "critical",
+    "nodeId": "cust-us-east",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Late Customer Order Commitment Risk",
+    "message": "Order co-102 for SKU-AP-BATTERY promise date (2026-06-28) is inside typical manufacturing lead time of 14 days.",
+    "details": "Earliest feasible production completion date is 2026-07-04.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-order-1",
+        "label": "Option A: Expedite inbound component components via Air Freight",
+        "impactCode": "air_expedite",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": -3,
+        "message": "Cuts component delivery cycle, shifting completion date forward to meet original promise."
+      },
+      {
+        "id": "sol-order-2",
+        "label": "Option B: Proactively reschedule order delivery with customer",
+        "impactCode": "reschedule",
+        "costImpact": 0,
+        "leadTimeDeltaDays": 5,
+        "message": "Updates promise date with 0 additional cost but results in slight service level penalty."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-order-36427e",
+    "type": "delivery_delay_risk",
+    "severity": "critical",
+    "nodeId": "cust-eu-central",
+    "sku": "SKU-AP-BATTERY",
+    "title": "Late Customer Order Commitment Risk",
+    "message": "Order co-103 for SKU-AP-BATTERY promise date (2026-06-26) is inside typical manufacturing lead time of 14 days.",
+    "details": "Earliest feasible production completion date is 2026-07-04.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-order-1",
+        "label": "Option A: Expedite inbound component components via Air Freight",
+        "impactCode": "air_expedite",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": -3,
+        "message": "Cuts component delivery cycle, shifting completion date forward to meet original promise."
+      },
+      {
+        "id": "sol-order-2",
+        "label": "Option B: Proactively reschedule order delivery with customer",
+        "impactCode": "reschedule",
+        "costImpact": 0,
+        "leadTimeDeltaDays": 5,
+        "message": "Updates promise date with 0 additional cost but results in slight service level penalty."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-order-074d37",
+    "type": "delivery_delay_risk",
+    "severity": "critical",
+    "nodeId": "cust-us-west",
+    "sku": "SKU-AP-SERVER",
+    "title": "Late Customer Order Commitment Risk",
+    "message": "Order co-104 for SKU-AP-SERVER promise date (2026-07-02) is inside typical manufacturing lead time of 21 days.",
+    "details": "Earliest feasible production completion date is 2026-07-11.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-order-1",
+        "label": "Option A: Expedite inbound component components via Air Freight",
+        "impactCode": "air_expedite",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": -3,
+        "message": "Cuts component delivery cycle, shifting completion date forward to meet original promise."
+      },
+      {
+        "id": "sol-order-2",
+        "label": "Option B: Proactively reschedule order delivery with customer",
+        "impactCode": "reschedule",
+        "costImpact": 0,
+        "leadTimeDeltaDays": 5,
+        "message": "Updates promise date with 0 additional cost but results in slight service level penalty."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-order-47499a",
+    "type": "delivery_delay_risk",
+    "severity": "critical",
+    "nodeId": "cust-asia-east",
+    "sku": "SKU-AP-SERVER",
+    "title": "Late Customer Order Commitment Risk",
+    "message": "Order co-105 for SKU-AP-SERVER promise date (2026-06-24) is inside typical manufacturing lead time of 21 days.",
+    "details": "Earliest feasible production completion date is 2026-07-11.",
+    "prescriptiveSolutions": [
+      {
+        "id": "sol-order-1",
+        "label": "Option A: Expedite inbound component components via Air Freight",
+        "impactCode": "air_expedite",
+        "costImpact": 4500,
+        "leadTimeDeltaDays": -3,
+        "message": "Cuts component delivery cycle, shifting completion date forward to meet original promise."
+      },
+      {
+        "id": "sol-order-2",
+        "label": "Option B: Proactively reschedule order delivery with customer",
+        "impactCode": "reschedule",
+        "costImpact": 0,
+        "leadTimeDeltaDays": 5,
+        "message": "Updates promise date with 0 additional cost but results in slight service level penalty."
+      }
+    ],
+    "timestamp": "2026-06-20T22:01:41.050Z"
+  },
+  {
+    "id": "exc-auto-80c263",
+    "title": "Supplier sup-cells-korea Delay Alert",
+    "sku": "SUB-CELL-PACK",
+    "nodeId": "sup-cells-korea",
+    "severity": "warning",
+    "costImpact": 0,
+    "status": "self_healed",
+    "governanceLevel": 1,
+    "auditTrailMarkdown": "\n### 🧠 Explainable AI (XAI) Reasoning Audit [xai-4f3e279c]\n**Timestamp:** 2026-06-20T22:01:55.790Z\n**Triggering Event:** Supplier sup-cells-korea Delay Alert\n\n#### 🎯 Chain-of-Thought\n1. **Logistics Agent:** Identified delay signal on SUB-CELL-PACK. Searched policy base. Referencing standard SCM SLA guides. Ocean routes are blocked; considering premium Air Freight.\n2. **Inventory Agent:** Safety stock buffers are adequate (1104 units available). Recommending buffer absorption. No premium air charges needed.\n\n#### ⚖️ Simulated & Rejected Alternatives\n* **Alternative 1 (Expedited Priority Air Sourcing):** Immediately order raw materials from secondary vendor and fly them.\n  - *Structural Landed Cost:* $18000\n  - *Reason for Rejection:* Buffer stock already covers the lead-time gap; spending air-freight premium violates SOP-101.\n\n#### 💵 Financial Impact Delta\n* **Landed Cost Delta:** +$0\n* **SLA Breach Penalty Mitigated:** $30000\n* **Net Margin Impact:** +$30000\n* **Final Customer OTIF Target:** 98%\n",
+    "proposedActions": [
+      {
+        "type": "ADJUST_SAFETY_STOCK",
+        "payload": {
+          "sku": "SUB-CELL-PACK",
+          "quantity": 1054
+        }
+      }
+    ],
+    "resolvedAt": "2026-06-20T22:01:56.132Z",
+    "timestamp": "2026-06-20T22:01:56.132Z"
+  }
+]
