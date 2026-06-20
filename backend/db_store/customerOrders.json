@@ -1,0 +1,52 @@
+[
+  {
+    "id": "co-101",
+    "customerId": "cust-us-west",
+    "sku": "SKU-AP-BATTERY",
+    "quantity": 120,
+    "unitPrice": 18500,
+    "orderDate": "2026-06-18",
+    "promiseDate": "2026-06-25",
+    "status": "confirmed"
+  },
+  {
+    "id": "co-102",
+    "customerId": "cust-us-east",
+    "sku": "SKU-AP-BATTERY",
+    "quantity": 150,
+    "unitPrice": 18500,
+    "orderDate": "2026-06-19",
+    "promiseDate": "2026-06-28",
+    "status": "confirmed"
+  },
+  {
+    "id": "co-103",
+    "customerId": "cust-eu-central",
+    "sku": "SKU-AP-BATTERY",
+    "quantity": 80,
+    "unitPrice": 19000,
+    "orderDate": "2026-06-17",
+    "promiseDate": "2026-06-26",
+    "status": "confirmed"
+  },
+  {
+    "id": "co-104",
+    "customerId": "cust-us-west",
+    "sku": "SKU-AP-SERVER",
+    "quantity": 15,
+    "unitPrice": 75000,
+    "orderDate": "2026-06-19",
+    "promiseDate": "2026-07-02",
+    "status": "confirmed"
+  },
+  {
+    "id": "co-105",
+    "customerId": "cust-asia-east",
+    "sku": "SKU-AP-SERVER",
+    "quantity": 22,
+    "unitPrice": 78000,
+    "orderDate": "2026-06-15",
+    "promiseDate": "2026-06-24",
+    "status": "pending_allocation"
+  }
+]

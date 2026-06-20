@@ -1,0 +1,24 @@
+[
+  {
+    "id": "map-001",
+    "systemType": "SAP",
+    "sourceTable": "MATMAS05 (Material Master)",
+    "sourceField": "MATNR",
+    "canonicalField": "sku",
+    "confidence": 0.98,
+    "rationale": "Standard SAP naming standard for Material Number matched SKU.",
+    "status": "approved",
+    "sampleValue": "SKU-AP-BATTERY"
+  },
+  {
+    "id": "map-002",
+    "systemType": "SAP",
+    "sourceTable": "MATMAS05 (Material Master)",
+    "sourceField": "MAKTX",
+    "canonicalField": "name",
+    "confidence": 0.94,
+    "rationale": "Material description description matched Name.",
+    "status": "approved",
+    "sampleValue": "Apex-V Lithium Pack 100kWh"
+  }
+]

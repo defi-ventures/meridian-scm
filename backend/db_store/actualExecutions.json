@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ex-t1",
+    "entityType": "PurchaseOrder",
+    "refId": "po-501",
+    "supplierId": "sup-lithium-chile",
+    "sku": "RM-LITHIUM-HYDROXIDE",
+    "statedLeadTimeDays": 15,
+    "actualLeadTimeDays": 19,
+    "deviationDays": 4,
+    "timestamp": "2026-06-19T07:20:39.058Z"
+  },
+  {
+    "id": "ex-t2",
+    "entityType": "PurchaseOrder",
+    "refId": "po-501",
+    "supplierId": "sup-lithium-chile",
+    "sku": "RM-LITHIUM-HYDROXIDE",
+    "statedLeadTimeDays": 15,
+    "actualLeadTimeDays": 19,
+    "deviationDays": 4,
+    "timestamp": "2026-06-19T07:20:39.058Z"
+  }
+]

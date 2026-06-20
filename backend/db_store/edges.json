@@ -1,0 +1,4655 @@
+[
+  {
+    "id": "lane-cobalt-to-cells",
+    "source": "sup-cobalt-congo",
+    "target": "sup-cells-korea",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 28,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-silicon-to-chips",
+    "source": "sup-silicon-vietnam",
+    "target": "sup-chips-taiwan",
+    "type": "sourcing",
+    "costPerUnit": 8,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-lithium-to-austin",
+    "source": "sup-lithium-chile",
+    "target": "plant-austin",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 14,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-lithium-to-berlin",
+    "source": "sup-lithium-chile",
+    "target": "plant-berlin",
+    "type": "sourcing",
+    "costPerUnit": 50,
+    "transitTimeDays": 18,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-cells-to-austin",
+    "source": "sup-cells-korea",
+    "target": "plant-austin",
+    "type": "sourcing",
+    "costPerUnit": 120,
+    "transitTimeDays": 12,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-cells-to-berlin",
+    "source": "sup-cells-korea",
+    "target": "plant-berlin",
+    "type": "sourcing",
+    "costPerUnit": 110,
+    "transitTimeDays": 16,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-chips-to-austin",
+    "source": "sup-chips-taiwan",
+    "target": "plant-austin",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 3,
+    "mode": "air"
+  },
+  {
+    "id": "lane-chips-to-berlin",
+    "source": "sup-chips-taiwan",
+    "target": "plant-berlin",
+    "type": "sourcing",
+    "costPerUnit": 38,
+    "transitTimeDays": 4,
+    "mode": "air"
+  },
+  {
+    "id": "lane-steel-to-austin",
+    "source": "sup-steel-ohio",
+    "target": "plant-austin",
+    "type": "sourcing",
+    "costPerUnit": 22,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-steel-to-berlin",
+    "source": "sup-steel-ohio",
+    "target": "plant-berlin",
+    "type": "sourcing",
+    "costPerUnit": 85,
+    "transitTimeDays": 15,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-austin-to-lax",
+    "source": "plant-austin",
+    "target": "dc-lax",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 2,
+    "mode": "road"
+  },
+  {
+    "id": "lane-berlin-to-rotterdam",
+    "source": "plant-berlin",
+    "target": "dc-rotterdam",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 1,
+    "mode": "road"
+  },
+  {
+    "id": "lane-austin-to-shanghai",
+    "source": "plant-austin",
+    "target": "dc-shanghai",
+    "type": "distribution",
+    "costPerUnit": 95,
+    "transitTimeDays": 14,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-lax-to-us-west",
+    "source": "dc-lax",
+    "target": "cust-us-west",
+    "type": "last_mile",
+    "costPerUnit": 5,
+    "transitTimeDays": 1,
+    "mode": "road"
+  },
+  {
+    "id": "lane-lax-to-us-east",
+    "source": "dc-lax",
+    "target": "cust-us-east",
+    "type": "last_mile",
+    "costPerUnit": 15,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-rotterdam-to-eu-central",
+    "source": "dc-rotterdam",
+    "target": "cust-eu-central",
+    "type": "last_mile",
+    "costPerUnit": 6,
+    "transitTimeDays": 2,
+    "mode": "road"
+  },
+  {
+    "id": "lane-shanghai-to-asia-east",
+    "source": "dc-shanghai",
+    "target": "cust-asia-east",
+    "type": "last_mile",
+    "costPerUnit": 25,
+    "transitTimeDays": 3,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-1",
+    "source": "node-dyn-2",
+    "target": "node-dyn-15",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-2",
+    "source": "node-dyn-3",
+    "target": "node-dyn-16",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-3",
+    "source": "node-dyn-4",
+    "target": "node-dyn-17",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-4",
+    "source": "node-dyn-5",
+    "target": "node-dyn-18",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-5",
+    "source": "node-dyn-6",
+    "target": "node-dyn-19",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-6",
+    "source": "node-dyn-7",
+    "target": "node-dyn-20",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-7",
+    "source": "node-dyn-8",
+    "target": "node-dyn-21",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-8",
+    "source": "node-dyn-9",
+    "target": "node-dyn-22",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-9",
+    "source": "node-dyn-10",
+    "target": "node-dyn-23",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-10",
+    "source": "node-dyn-11",
+    "target": "node-dyn-24",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-11",
+    "source": "node-dyn-12",
+    "target": "node-dyn-25",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-12",
+    "source": "node-dyn-13",
+    "target": "node-dyn-26",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-13",
+    "source": "node-dyn-14",
+    "target": "node-dyn-27",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-14",
+    "source": "node-dyn-15",
+    "target": "node-dyn-28",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-15",
+    "source": "node-dyn-16",
+    "target": "node-dyn-29",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-16",
+    "source": "node-dyn-17",
+    "target": "node-dyn-30",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-17",
+    "source": "node-dyn-18",
+    "target": "node-dyn-31",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-18",
+    "source": "node-dyn-19",
+    "target": "node-dyn-32",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-19",
+    "source": "node-dyn-20",
+    "target": "node-dyn-33",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-20",
+    "source": "node-dyn-21",
+    "target": "node-dyn-34",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-21",
+    "source": "node-dyn-22",
+    "target": "node-dyn-35",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-22",
+    "source": "node-dyn-23",
+    "target": "node-dyn-36",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-23",
+    "source": "node-dyn-24",
+    "target": "node-dyn-37",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-24",
+    "source": "node-dyn-25",
+    "target": "node-dyn-38",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-25",
+    "source": "node-dyn-26",
+    "target": "node-dyn-39",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-26",
+    "source": "node-dyn-27",
+    "target": "node-dyn-40",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-27",
+    "source": "node-dyn-28",
+    "target": "node-dyn-41",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-28",
+    "source": "node-dyn-29",
+    "target": "node-dyn-42",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-29",
+    "source": "node-dyn-30",
+    "target": "node-dyn-43",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-30",
+    "source": "node-dyn-31",
+    "target": "node-dyn-44",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-31",
+    "source": "node-dyn-32",
+    "target": "node-dyn-45",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-32",
+    "source": "node-dyn-33",
+    "target": "node-dyn-46",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-33",
+    "source": "node-dyn-34",
+    "target": "node-dyn-47",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-34",
+    "source": "node-dyn-35",
+    "target": "node-dyn-48",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-35",
+    "source": "node-dyn-36",
+    "target": "node-dyn-49",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-36",
+    "source": "node-dyn-37",
+    "target": "node-dyn-50",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-37",
+    "source": "node-dyn-38",
+    "target": "node-dyn-51",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-38",
+    "source": "node-dyn-39",
+    "target": "node-dyn-52",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-39",
+    "source": "node-dyn-40",
+    "target": "node-dyn-53",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-40",
+    "source": "node-dyn-41",
+    "target": "node-dyn-54",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-41",
+    "source": "node-dyn-42",
+    "target": "node-dyn-55",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-42",
+    "source": "node-dyn-43",
+    "target": "node-dyn-56",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-43",
+    "source": "node-dyn-44",
+    "target": "node-dyn-57",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-44",
+    "source": "node-dyn-45",
+    "target": "node-dyn-58",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-45",
+    "source": "node-dyn-46",
+    "target": "node-dyn-59",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-46",
+    "source": "node-dyn-47",
+    "target": "node-dyn-60",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-47",
+    "source": "node-dyn-48",
+    "target": "node-dyn-61",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-48",
+    "source": "node-dyn-49",
+    "target": "node-dyn-62",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-49",
+    "source": "node-dyn-50",
+    "target": "node-dyn-63",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-50",
+    "source": "node-dyn-51",
+    "target": "node-dyn-64",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-51",
+    "source": "node-dyn-52",
+    "target": "node-dyn-65",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-52",
+    "source": "node-dyn-53",
+    "target": "node-dyn-66",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-53",
+    "source": "node-dyn-54",
+    "target": "node-dyn-67",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-54",
+    "source": "node-dyn-55",
+    "target": "node-dyn-68",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-55",
+    "source": "node-dyn-56",
+    "target": "node-dyn-69",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-56",
+    "source": "node-dyn-57",
+    "target": "node-dyn-70",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-57",
+    "source": "node-dyn-58",
+    "target": "node-dyn-71",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-58",
+    "source": "node-dyn-59",
+    "target": "node-dyn-72",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-59",
+    "source": "node-dyn-60",
+    "target": "node-dyn-73",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-60",
+    "source": "node-dyn-61",
+    "target": "node-dyn-74",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-61",
+    "source": "node-dyn-62",
+    "target": "node-dyn-75",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-62",
+    "source": "node-dyn-63",
+    "target": "node-dyn-76",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-63",
+    "source": "node-dyn-64",
+    "target": "node-dyn-77",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-64",
+    "source": "node-dyn-65",
+    "target": "node-dyn-78",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-65",
+    "source": "node-dyn-66",
+    "target": "node-dyn-79",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-66",
+    "source": "node-dyn-67",
+    "target": "node-dyn-80",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-67",
+    "source": "node-dyn-68",
+    "target": "node-dyn-81",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-68",
+    "source": "node-dyn-69",
+    "target": "node-dyn-82",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-69",
+    "source": "node-dyn-70",
+    "target": "node-dyn-83",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-70",
+    "source": "node-dyn-71",
+    "target": "node-dyn-84",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-71",
+    "source": "node-dyn-72",
+    "target": "node-dyn-85",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-72",
+    "source": "node-dyn-73",
+    "target": "node-dyn-86",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-73",
+    "source": "node-dyn-74",
+    "target": "node-dyn-87",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-74",
+    "source": "node-dyn-75",
+    "target": "node-dyn-88",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-75",
+    "source": "node-dyn-76",
+    "target": "node-dyn-89",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-76",
+    "source": "node-dyn-77",
+    "target": "node-dyn-90",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-77",
+    "source": "node-dyn-78",
+    "target": "node-dyn-91",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-78",
+    "source": "node-dyn-79",
+    "target": "node-dyn-92",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-79",
+    "source": "node-dyn-80",
+    "target": "node-dyn-93",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-80",
+    "source": "node-dyn-81",
+    "target": "node-dyn-94",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-81",
+    "source": "node-dyn-82",
+    "target": "node-dyn-95",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-82",
+    "source": "node-dyn-83",
+    "target": "node-dyn-96",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-83",
+    "source": "node-dyn-84",
+    "target": "node-dyn-97",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-84",
+    "source": "node-dyn-85",
+    "target": "node-dyn-98",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-85",
+    "source": "node-dyn-86",
+    "target": "node-dyn-99",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-86",
+    "source": "node-dyn-87",
+    "target": "node-dyn-100",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-87",
+    "source": "node-dyn-88",
+    "target": "node-dyn-101",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-88",
+    "source": "node-dyn-89",
+    "target": "node-dyn-102",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-89",
+    "source": "node-dyn-90",
+    "target": "node-dyn-103",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-90",
+    "source": "node-dyn-91",
+    "target": "node-dyn-104",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-91",
+    "source": "node-dyn-92",
+    "target": "node-dyn-105",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-92",
+    "source": "node-dyn-93",
+    "target": "node-dyn-106",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-93",
+    "source": "node-dyn-94",
+    "target": "node-dyn-107",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-94",
+    "source": "node-dyn-95",
+    "target": "node-dyn-108",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-95",
+    "source": "node-dyn-96",
+    "target": "node-dyn-109",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-96",
+    "source": "node-dyn-97",
+    "target": "node-dyn-110",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-97",
+    "source": "node-dyn-98",
+    "target": "node-dyn-111",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-98",
+    "source": "node-dyn-99",
+    "target": "node-dyn-112",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-99",
+    "source": "node-dyn-100",
+    "target": "node-dyn-113",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-100",
+    "source": "node-dyn-101",
+    "target": "node-dyn-114",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-101",
+    "source": "node-dyn-102",
+    "target": "node-dyn-115",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-102",
+    "source": "node-dyn-103",
+    "target": "node-dyn-116",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-103",
+    "source": "node-dyn-104",
+    "target": "node-dyn-117",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-104",
+    "source": "node-dyn-105",
+    "target": "node-dyn-118",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-105",
+    "source": "node-dyn-106",
+    "target": "node-dyn-119",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-106",
+    "source": "node-dyn-107",
+    "target": "node-dyn-120",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-107",
+    "source": "node-dyn-108",
+    "target": "node-dyn-121",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-108",
+    "source": "node-dyn-109",
+    "target": "node-dyn-122",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-109",
+    "source": "node-dyn-110",
+    "target": "node-dyn-123",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-110",
+    "source": "node-dyn-111",
+    "target": "node-dyn-124",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-111",
+    "source": "node-dyn-112",
+    "target": "node-dyn-125",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-112",
+    "source": "node-dyn-113",
+    "target": "node-dyn-126",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-113",
+    "source": "node-dyn-114",
+    "target": "node-dyn-127",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-114",
+    "source": "node-dyn-115",
+    "target": "node-dyn-128",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-115",
+    "source": "node-dyn-116",
+    "target": "node-dyn-129",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-116",
+    "source": "node-dyn-117",
+    "target": "node-dyn-130",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-117",
+    "source": "node-dyn-118",
+    "target": "node-dyn-131",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-118",
+    "source": "node-dyn-119",
+    "target": "node-dyn-132",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-119",
+    "source": "node-dyn-120",
+    "target": "node-dyn-133",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-120",
+    "source": "node-dyn-121",
+    "target": "node-dyn-134",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-121",
+    "source": "node-dyn-122",
+    "target": "node-dyn-135",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-122",
+    "source": "node-dyn-123",
+    "target": "node-dyn-136",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-123",
+    "source": "node-dyn-124",
+    "target": "node-dyn-137",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-124",
+    "source": "node-dyn-125",
+    "target": "node-dyn-138",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-125",
+    "source": "node-dyn-126",
+    "target": "node-dyn-139",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-126",
+    "source": "node-dyn-127",
+    "target": "node-dyn-140",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-127",
+    "source": "node-dyn-128",
+    "target": "node-dyn-141",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-128",
+    "source": "node-dyn-129",
+    "target": "node-dyn-142",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-129",
+    "source": "node-dyn-130",
+    "target": "node-dyn-143",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-130",
+    "source": "node-dyn-131",
+    "target": "node-dyn-144",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-131",
+    "source": "node-dyn-132",
+    "target": "node-dyn-145",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-132",
+    "source": "node-dyn-133",
+    "target": "node-dyn-146",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-133",
+    "source": "node-dyn-134",
+    "target": "node-dyn-147",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-134",
+    "source": "node-dyn-135",
+    "target": "node-dyn-148",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-135",
+    "source": "node-dyn-136",
+    "target": "node-dyn-149",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-136",
+    "source": "node-dyn-137",
+    "target": "node-dyn-150",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-137",
+    "source": "node-dyn-138",
+    "target": "node-dyn-151",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-138",
+    "source": "node-dyn-139",
+    "target": "node-dyn-152",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-139",
+    "source": "node-dyn-140",
+    "target": "node-dyn-153",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-140",
+    "source": "node-dyn-141",
+    "target": "node-dyn-154",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-141",
+    "source": "node-dyn-142",
+    "target": "node-dyn-155",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-142",
+    "source": "node-dyn-143",
+    "target": "node-dyn-156",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-143",
+    "source": "node-dyn-144",
+    "target": "node-dyn-157",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-144",
+    "source": "node-dyn-145",
+    "target": "node-dyn-158",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-145",
+    "source": "node-dyn-146",
+    "target": "node-dyn-159",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-146",
+    "source": "node-dyn-147",
+    "target": "node-dyn-160",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-147",
+    "source": "node-dyn-148",
+    "target": "node-dyn-161",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-148",
+    "source": "node-dyn-149",
+    "target": "node-dyn-162",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-149",
+    "source": "node-dyn-150",
+    "target": "node-dyn-163",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-150",
+    "source": "node-dyn-151",
+    "target": "node-dyn-164",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-151",
+    "source": "node-dyn-152",
+    "target": "node-dyn-165",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-152",
+    "source": "node-dyn-153",
+    "target": "node-dyn-166",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-153",
+    "source": "node-dyn-154",
+    "target": "node-dyn-167",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-154",
+    "source": "node-dyn-155",
+    "target": "node-dyn-168",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-155",
+    "source": "node-dyn-156",
+    "target": "node-dyn-169",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-156",
+    "source": "node-dyn-157",
+    "target": "node-dyn-170",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-157",
+    "source": "node-dyn-158",
+    "target": "node-dyn-171",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-158",
+    "source": "node-dyn-159",
+    "target": "node-dyn-172",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-159",
+    "source": "node-dyn-160",
+    "target": "node-dyn-173",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-160",
+    "source": "node-dyn-161",
+    "target": "node-dyn-174",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-161",
+    "source": "node-dyn-162",
+    "target": "node-dyn-175",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-162",
+    "source": "node-dyn-163",
+    "target": "node-dyn-176",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-163",
+    "source": "node-dyn-164",
+    "target": "node-dyn-177",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-164",
+    "source": "node-dyn-165",
+    "target": "node-dyn-178",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-165",
+    "source": "node-dyn-166",
+    "target": "node-dyn-179",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-166",
+    "source": "node-dyn-167",
+    "target": "node-dyn-180",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-167",
+    "source": "node-dyn-168",
+    "target": "node-dyn-181",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-168",
+    "source": "node-dyn-169",
+    "target": "node-dyn-182",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-169",
+    "source": "node-dyn-170",
+    "target": "node-dyn-183",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-170",
+    "source": "node-dyn-171",
+    "target": "node-dyn-184",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-171",
+    "source": "node-dyn-172",
+    "target": "node-dyn-185",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-172",
+    "source": "node-dyn-173",
+    "target": "node-dyn-186",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-173",
+    "source": "node-dyn-174",
+    "target": "node-dyn-187",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-174",
+    "source": "node-dyn-175",
+    "target": "node-dyn-188",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-175",
+    "source": "node-dyn-176",
+    "target": "node-dyn-189",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-176",
+    "source": "node-dyn-177",
+    "target": "node-dyn-190",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-177",
+    "source": "node-dyn-178",
+    "target": "node-dyn-191",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-178",
+    "source": "node-dyn-179",
+    "target": "node-dyn-192",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-179",
+    "source": "node-dyn-180",
+    "target": "node-dyn-193",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-180",
+    "source": "node-dyn-181",
+    "target": "node-dyn-194",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-181",
+    "source": "node-dyn-182",
+    "target": "node-dyn-195",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-182",
+    "source": "node-dyn-183",
+    "target": "node-dyn-196",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-183",
+    "source": "node-dyn-184",
+    "target": "node-dyn-197",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-184",
+    "source": "node-dyn-185",
+    "target": "node-dyn-198",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-185",
+    "source": "node-dyn-186",
+    "target": "node-dyn-199",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-186",
+    "source": "node-dyn-187",
+    "target": "node-dyn-200",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-187",
+    "source": "node-dyn-188",
+    "target": "node-dyn-201",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-188",
+    "source": "node-dyn-189",
+    "target": "node-dyn-202",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-189",
+    "source": "node-dyn-190",
+    "target": "node-dyn-203",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-190",
+    "source": "node-dyn-191",
+    "target": "node-dyn-204",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-191",
+    "source": "node-dyn-192",
+    "target": "node-dyn-205",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-192",
+    "source": "node-dyn-193",
+    "target": "node-dyn-206",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-193",
+    "source": "node-dyn-194",
+    "target": "node-dyn-207",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-194",
+    "source": "node-dyn-195",
+    "target": "node-dyn-208",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-195",
+    "source": "node-dyn-196",
+    "target": "node-dyn-209",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-196",
+    "source": "node-dyn-197",
+    "target": "node-dyn-210",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-197",
+    "source": "node-dyn-198",
+    "target": "node-dyn-211",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-198",
+    "source": "node-dyn-199",
+    "target": "node-dyn-212",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-199",
+    "source": "node-dyn-200",
+    "target": "node-dyn-213",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-200",
+    "source": "node-dyn-201",
+    "target": "node-dyn-214",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-201",
+    "source": "node-dyn-202",
+    "target": "node-dyn-215",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-202",
+    "source": "node-dyn-203",
+    "target": "node-dyn-216",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-203",
+    "source": "node-dyn-204",
+    "target": "node-dyn-217",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-204",
+    "source": "node-dyn-205",
+    "target": "node-dyn-218",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-205",
+    "source": "node-dyn-206",
+    "target": "node-dyn-219",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-206",
+    "source": "node-dyn-207",
+    "target": "node-dyn-220",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-207",
+    "source": "node-dyn-208",
+    "target": "node-dyn-221",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-208",
+    "source": "node-dyn-209",
+    "target": "node-dyn-222",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-209",
+    "source": "node-dyn-210",
+    "target": "node-dyn-223",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-210",
+    "source": "node-dyn-211",
+    "target": "node-dyn-224",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-211",
+    "source": "node-dyn-212",
+    "target": "node-dyn-225",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-212",
+    "source": "node-dyn-213",
+    "target": "node-dyn-226",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-213",
+    "source": "node-dyn-214",
+    "target": "node-dyn-227",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-214",
+    "source": "node-dyn-215",
+    "target": "node-dyn-228",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-215",
+    "source": "node-dyn-216",
+    "target": "node-dyn-229",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-216",
+    "source": "node-dyn-217",
+    "target": "node-dyn-230",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-217",
+    "source": "node-dyn-218",
+    "target": "node-dyn-231",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-218",
+    "source": "node-dyn-219",
+    "target": "node-dyn-232",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-219",
+    "source": "node-dyn-220",
+    "target": "node-dyn-233",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-220",
+    "source": "node-dyn-221",
+    "target": "node-dyn-234",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-221",
+    "source": "node-dyn-222",
+    "target": "node-dyn-235",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-222",
+    "source": "node-dyn-223",
+    "target": "node-dyn-236",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-223",
+    "source": "node-dyn-224",
+    "target": "node-dyn-237",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-224",
+    "source": "node-dyn-225",
+    "target": "node-dyn-238",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-225",
+    "source": "node-dyn-226",
+    "target": "node-dyn-239",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-226",
+    "source": "node-dyn-227",
+    "target": "node-dyn-240",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-227",
+    "source": "node-dyn-228",
+    "target": "node-dyn-241",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-228",
+    "source": "node-dyn-229",
+    "target": "node-dyn-242",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-229",
+    "source": "node-dyn-230",
+    "target": "node-dyn-243",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-230",
+    "source": "node-dyn-231",
+    "target": "node-dyn-244",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-231",
+    "source": "node-dyn-232",
+    "target": "node-dyn-245",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-232",
+    "source": "node-dyn-233",
+    "target": "node-dyn-246",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-233",
+    "source": "node-dyn-234",
+    "target": "node-dyn-247",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-234",
+    "source": "node-dyn-235",
+    "target": "node-dyn-248",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-235",
+    "source": "node-dyn-236",
+    "target": "node-dyn-249",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-236",
+    "source": "node-dyn-237",
+    "target": "node-dyn-250",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-237",
+    "source": "node-dyn-238",
+    "target": "node-dyn-251",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-238",
+    "source": "node-dyn-239",
+    "target": "node-dyn-252",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-239",
+    "source": "node-dyn-240",
+    "target": "node-dyn-253",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-240",
+    "source": "node-dyn-241",
+    "target": "node-dyn-254",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-241",
+    "source": "node-dyn-242",
+    "target": "node-dyn-255",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-242",
+    "source": "node-dyn-243",
+    "target": "node-dyn-256",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-243",
+    "source": "node-dyn-244",
+    "target": "node-dyn-257",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-244",
+    "source": "node-dyn-245",
+    "target": "node-dyn-258",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-245",
+    "source": "node-dyn-246",
+    "target": "node-dyn-259",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-246",
+    "source": "node-dyn-247",
+    "target": "node-dyn-260",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-247",
+    "source": "node-dyn-248",
+    "target": "node-dyn-261",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-248",
+    "source": "node-dyn-249",
+    "target": "node-dyn-262",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-249",
+    "source": "node-dyn-250",
+    "target": "node-dyn-263",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-250",
+    "source": "node-dyn-251",
+    "target": "node-dyn-264",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-251",
+    "source": "node-dyn-252",
+    "target": "node-dyn-265",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-252",
+    "source": "node-dyn-253",
+    "target": "node-dyn-266",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-253",
+    "source": "node-dyn-254",
+    "target": "node-dyn-267",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-254",
+    "source": "node-dyn-255",
+    "target": "node-dyn-268",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-255",
+    "source": "node-dyn-256",
+    "target": "node-dyn-269",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-256",
+    "source": "node-dyn-257",
+    "target": "node-dyn-270",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-257",
+    "source": "node-dyn-258",
+    "target": "node-dyn-271",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-258",
+    "source": "node-dyn-259",
+    "target": "node-dyn-272",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-259",
+    "source": "node-dyn-260",
+    "target": "node-dyn-273",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-260",
+    "source": "node-dyn-261",
+    "target": "node-dyn-274",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-261",
+    "source": "node-dyn-262",
+    "target": "node-dyn-275",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-262",
+    "source": "node-dyn-263",
+    "target": "node-dyn-276",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-263",
+    "source": "node-dyn-264",
+    "target": "node-dyn-277",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-264",
+    "source": "node-dyn-265",
+    "target": "node-dyn-278",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-265",
+    "source": "node-dyn-266",
+    "target": "node-dyn-279",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-266",
+    "source": "node-dyn-267",
+    "target": "node-dyn-280",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-267",
+    "source": "node-dyn-268",
+    "target": "node-dyn-281",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-268",
+    "source": "node-dyn-269",
+    "target": "node-dyn-282",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-269",
+    "source": "node-dyn-270",
+    "target": "node-dyn-283",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-270",
+    "source": "node-dyn-271",
+    "target": "node-dyn-284",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-271",
+    "source": "node-dyn-272",
+    "target": "node-dyn-285",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-272",
+    "source": "node-dyn-273",
+    "target": "node-dyn-286",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-273",
+    "source": "node-dyn-274",
+    "target": "node-dyn-287",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-274",
+    "source": "node-dyn-275",
+    "target": "node-dyn-288",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-275",
+    "source": "node-dyn-276",
+    "target": "node-dyn-289",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-276",
+    "source": "node-dyn-277",
+    "target": "node-dyn-290",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-277",
+    "source": "node-dyn-278",
+    "target": "node-dyn-291",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-278",
+    "source": "node-dyn-279",
+    "target": "node-dyn-292",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-279",
+    "source": "node-dyn-280",
+    "target": "node-dyn-293",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-280",
+    "source": "node-dyn-281",
+    "target": "node-dyn-294",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-281",
+    "source": "node-dyn-282",
+    "target": "node-dyn-295",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-282",
+    "source": "node-dyn-283",
+    "target": "node-dyn-296",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-283",
+    "source": "node-dyn-284",
+    "target": "node-dyn-297",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-284",
+    "source": "node-dyn-285",
+    "target": "node-dyn-298",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-285",
+    "source": "node-dyn-286",
+    "target": "node-dyn-299",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-286",
+    "source": "node-dyn-287",
+    "target": "node-dyn-300",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-287",
+    "source": "node-dyn-288",
+    "target": "node-dyn-301",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-288",
+    "source": "node-dyn-289",
+    "target": "node-dyn-302",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-289",
+    "source": "node-dyn-290",
+    "target": "node-dyn-303",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-290",
+    "source": "node-dyn-291",
+    "target": "node-dyn-304",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-291",
+    "source": "node-dyn-292",
+    "target": "node-dyn-305",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-292",
+    "source": "node-dyn-293",
+    "target": "node-dyn-306",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-293",
+    "source": "node-dyn-294",
+    "target": "node-dyn-307",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-294",
+    "source": "node-dyn-295",
+    "target": "node-dyn-308",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-295",
+    "source": "node-dyn-296",
+    "target": "node-dyn-309",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-296",
+    "source": "node-dyn-297",
+    "target": "node-dyn-310",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-297",
+    "source": "node-dyn-298",
+    "target": "node-dyn-311",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-298",
+    "source": "node-dyn-299",
+    "target": "node-dyn-312",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-299",
+    "source": "node-dyn-300",
+    "target": "node-dyn-313",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-300",
+    "source": "node-dyn-301",
+    "target": "node-dyn-314",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-301",
+    "source": "node-dyn-302",
+    "target": "node-dyn-315",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-302",
+    "source": "node-dyn-303",
+    "target": "node-dyn-316",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-303",
+    "source": "node-dyn-304",
+    "target": "node-dyn-317",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-304",
+    "source": "node-dyn-305",
+    "target": "node-dyn-318",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-305",
+    "source": "node-dyn-306",
+    "target": "node-dyn-319",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-306",
+    "source": "node-dyn-307",
+    "target": "node-dyn-320",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-307",
+    "source": "node-dyn-308",
+    "target": "node-dyn-321",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-308",
+    "source": "node-dyn-309",
+    "target": "node-dyn-322",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-309",
+    "source": "node-dyn-310",
+    "target": "node-dyn-323",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-310",
+    "source": "node-dyn-311",
+    "target": "node-dyn-324",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-311",
+    "source": "node-dyn-312",
+    "target": "node-dyn-325",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-312",
+    "source": "node-dyn-313",
+    "target": "node-dyn-326",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-313",
+    "source": "node-dyn-314",
+    "target": "node-dyn-327",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-314",
+    "source": "node-dyn-315",
+    "target": "node-dyn-328",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-315",
+    "source": "node-dyn-316",
+    "target": "node-dyn-329",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-316",
+    "source": "node-dyn-317",
+    "target": "node-dyn-330",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-317",
+    "source": "node-dyn-318",
+    "target": "node-dyn-331",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-318",
+    "source": "node-dyn-319",
+    "target": "node-dyn-332",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-319",
+    "source": "node-dyn-320",
+    "target": "node-dyn-333",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-320",
+    "source": "node-dyn-321",
+    "target": "node-dyn-334",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-321",
+    "source": "node-dyn-322",
+    "target": "node-dyn-335",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-322",
+    "source": "node-dyn-323",
+    "target": "node-dyn-336",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-323",
+    "source": "node-dyn-324",
+    "target": "node-dyn-337",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-324",
+    "source": "node-dyn-325",
+    "target": "node-dyn-338",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-325",
+    "source": "node-dyn-326",
+    "target": "node-dyn-339",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-326",
+    "source": "node-dyn-327",
+    "target": "node-dyn-340",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-327",
+    "source": "node-dyn-328",
+    "target": "node-dyn-341",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-328",
+    "source": "node-dyn-329",
+    "target": "node-dyn-342",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-329",
+    "source": "node-dyn-330",
+    "target": "node-dyn-343",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-330",
+    "source": "node-dyn-331",
+    "target": "node-dyn-344",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-331",
+    "source": "node-dyn-332",
+    "target": "node-dyn-345",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-332",
+    "source": "node-dyn-333",
+    "target": "node-dyn-346",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-333",
+    "source": "node-dyn-334",
+    "target": "node-dyn-347",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-334",
+    "source": "node-dyn-335",
+    "target": "node-dyn-348",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-335",
+    "source": "node-dyn-336",
+    "target": "node-dyn-349",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-336",
+    "source": "node-dyn-337",
+    "target": "node-dyn-350",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-337",
+    "source": "node-dyn-338",
+    "target": "node-dyn-351",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-338",
+    "source": "node-dyn-339",
+    "target": "node-dyn-352",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-339",
+    "source": "node-dyn-340",
+    "target": "node-dyn-353",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-340",
+    "source": "node-dyn-341",
+    "target": "node-dyn-354",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-341",
+    "source": "node-dyn-342",
+    "target": "node-dyn-355",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-342",
+    "source": "node-dyn-343",
+    "target": "node-dyn-356",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-343",
+    "source": "node-dyn-344",
+    "target": "node-dyn-357",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-344",
+    "source": "node-dyn-345",
+    "target": "node-dyn-358",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-345",
+    "source": "node-dyn-346",
+    "target": "node-dyn-359",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-346",
+    "source": "node-dyn-347",
+    "target": "node-dyn-360",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-347",
+    "source": "node-dyn-348",
+    "target": "node-dyn-361",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-348",
+    "source": "node-dyn-349",
+    "target": "node-dyn-362",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-349",
+    "source": "node-dyn-350",
+    "target": "node-dyn-363",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-350",
+    "source": "node-dyn-351",
+    "target": "node-dyn-364",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-351",
+    "source": "node-dyn-352",
+    "target": "node-dyn-365",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-352",
+    "source": "node-dyn-353",
+    "target": "node-dyn-366",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-353",
+    "source": "node-dyn-354",
+    "target": "node-dyn-367",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-354",
+    "source": "node-dyn-355",
+    "target": "node-dyn-368",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-355",
+    "source": "node-dyn-356",
+    "target": "node-dyn-369",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-356",
+    "source": "node-dyn-357",
+    "target": "node-dyn-370",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-357",
+    "source": "node-dyn-358",
+    "target": "node-dyn-371",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-358",
+    "source": "node-dyn-359",
+    "target": "node-dyn-372",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-359",
+    "source": "node-dyn-360",
+    "target": "node-dyn-373",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-360",
+    "source": "node-dyn-361",
+    "target": "node-dyn-374",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-361",
+    "source": "node-dyn-362",
+    "target": "node-dyn-375",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-362",
+    "source": "node-dyn-363",
+    "target": "node-dyn-376",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-363",
+    "source": "node-dyn-364",
+    "target": "node-dyn-377",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-364",
+    "source": "node-dyn-365",
+    "target": "node-dyn-378",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-365",
+    "source": "node-dyn-366",
+    "target": "node-dyn-379",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-366",
+    "source": "node-dyn-367",
+    "target": "node-dyn-380",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-367",
+    "source": "node-dyn-368",
+    "target": "node-dyn-381",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-368",
+    "source": "node-dyn-369",
+    "target": "node-dyn-382",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-369",
+    "source": "node-dyn-370",
+    "target": "node-dyn-383",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-370",
+    "source": "node-dyn-371",
+    "target": "node-dyn-384",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-371",
+    "source": "node-dyn-372",
+    "target": "node-dyn-385",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-372",
+    "source": "node-dyn-373",
+    "target": "node-dyn-386",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-373",
+    "source": "node-dyn-374",
+    "target": "node-dyn-387",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-374",
+    "source": "node-dyn-375",
+    "target": "node-dyn-388",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-375",
+    "source": "node-dyn-376",
+    "target": "node-dyn-389",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-376",
+    "source": "node-dyn-377",
+    "target": "node-dyn-390",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-377",
+    "source": "node-dyn-378",
+    "target": "node-dyn-391",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-378",
+    "source": "node-dyn-379",
+    "target": "node-dyn-392",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-379",
+    "source": "node-dyn-380",
+    "target": "node-dyn-393",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-380",
+    "source": "node-dyn-381",
+    "target": "node-dyn-394",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-381",
+    "source": "node-dyn-382",
+    "target": "node-dyn-395",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-382",
+    "source": "node-dyn-383",
+    "target": "node-dyn-396",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-383",
+    "source": "node-dyn-384",
+    "target": "node-dyn-397",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-384",
+    "source": "node-dyn-385",
+    "target": "node-dyn-398",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-385",
+    "source": "node-dyn-386",
+    "target": "node-dyn-399",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-386",
+    "source": "node-dyn-387",
+    "target": "node-dyn-400",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-387",
+    "source": "node-dyn-388",
+    "target": "node-dyn-1",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-388",
+    "source": "node-dyn-389",
+    "target": "node-dyn-2",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-389",
+    "source": "node-dyn-390",
+    "target": "node-dyn-3",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-390",
+    "source": "node-dyn-391",
+    "target": "node-dyn-4",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-391",
+    "source": "node-dyn-392",
+    "target": "node-dyn-5",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-392",
+    "source": "node-dyn-393",
+    "target": "node-dyn-6",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-393",
+    "source": "node-dyn-394",
+    "target": "node-dyn-7",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-394",
+    "source": "node-dyn-395",
+    "target": "node-dyn-8",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-395",
+    "source": "node-dyn-396",
+    "target": "node-dyn-9",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-396",
+    "source": "node-dyn-397",
+    "target": "node-dyn-10",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-397",
+    "source": "node-dyn-398",
+    "target": "node-dyn-11",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-398",
+    "source": "node-dyn-399",
+    "target": "node-dyn-12",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-399",
+    "source": "node-dyn-400",
+    "target": "node-dyn-13",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-400",
+    "source": "node-dyn-1",
+    "target": "node-dyn-14",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-401",
+    "source": "node-dyn-2",
+    "target": "node-dyn-15",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-402",
+    "source": "node-dyn-3",
+    "target": "node-dyn-16",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-403",
+    "source": "node-dyn-4",
+    "target": "node-dyn-17",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-404",
+    "source": "node-dyn-5",
+    "target": "node-dyn-18",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-405",
+    "source": "node-dyn-6",
+    "target": "node-dyn-19",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-406",
+    "source": "node-dyn-7",
+    "target": "node-dyn-20",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-407",
+    "source": "node-dyn-8",
+    "target": "node-dyn-21",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-408",
+    "source": "node-dyn-9",
+    "target": "node-dyn-22",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-409",
+    "source": "node-dyn-10",
+    "target": "node-dyn-23",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-410",
+    "source": "node-dyn-11",
+    "target": "node-dyn-24",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-411",
+    "source": "node-dyn-12",
+    "target": "node-dyn-25",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-412",
+    "source": "node-dyn-13",
+    "target": "node-dyn-26",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-413",
+    "source": "node-dyn-14",
+    "target": "node-dyn-27",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-414",
+    "source": "node-dyn-15",
+    "target": "node-dyn-28",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-415",
+    "source": "node-dyn-16",
+    "target": "node-dyn-29",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-416",
+    "source": "node-dyn-17",
+    "target": "node-dyn-30",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-417",
+    "source": "node-dyn-18",
+    "target": "node-dyn-31",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-418",
+    "source": "node-dyn-19",
+    "target": "node-dyn-32",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-419",
+    "source": "node-dyn-20",
+    "target": "node-dyn-33",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-420",
+    "source": "node-dyn-21",
+    "target": "node-dyn-34",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-421",
+    "source": "node-dyn-22",
+    "target": "node-dyn-35",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-422",
+    "source": "node-dyn-23",
+    "target": "node-dyn-36",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-423",
+    "source": "node-dyn-24",
+    "target": "node-dyn-37",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-424",
+    "source": "node-dyn-25",
+    "target": "node-dyn-38",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-425",
+    "source": "node-dyn-26",
+    "target": "node-dyn-39",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-426",
+    "source": "node-dyn-27",
+    "target": "node-dyn-40",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-427",
+    "source": "node-dyn-28",
+    "target": "node-dyn-41",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-428",
+    "source": "node-dyn-29",
+    "target": "node-dyn-42",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-429",
+    "source": "node-dyn-30",
+    "target": "node-dyn-43",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-430",
+    "source": "node-dyn-31",
+    "target": "node-dyn-44",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-431",
+    "source": "node-dyn-32",
+    "target": "node-dyn-45",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-432",
+    "source": "node-dyn-33",
+    "target": "node-dyn-46",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-433",
+    "source": "node-dyn-34",
+    "target": "node-dyn-47",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-434",
+    "source": "node-dyn-35",
+    "target": "node-dyn-48",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-435",
+    "source": "node-dyn-36",
+    "target": "node-dyn-49",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-436",
+    "source": "node-dyn-37",
+    "target": "node-dyn-50",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-437",
+    "source": "node-dyn-38",
+    "target": "node-dyn-51",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-438",
+    "source": "node-dyn-39",
+    "target": "node-dyn-52",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-439",
+    "source": "node-dyn-40",
+    "target": "node-dyn-53",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-440",
+    "source": "node-dyn-41",
+    "target": "node-dyn-54",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-441",
+    "source": "node-dyn-42",
+    "target": "node-dyn-55",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-442",
+    "source": "node-dyn-43",
+    "target": "node-dyn-56",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-443",
+    "source": "node-dyn-44",
+    "target": "node-dyn-57",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-444",
+    "source": "node-dyn-45",
+    "target": "node-dyn-58",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-445",
+    "source": "node-dyn-46",
+    "target": "node-dyn-59",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-446",
+    "source": "node-dyn-47",
+    "target": "node-dyn-60",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-447",
+    "source": "node-dyn-48",
+    "target": "node-dyn-61",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-448",
+    "source": "node-dyn-49",
+    "target": "node-dyn-62",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-449",
+    "source": "node-dyn-50",
+    "target": "node-dyn-63",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-450",
+    "source": "node-dyn-51",
+    "target": "node-dyn-64",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-451",
+    "source": "node-dyn-52",
+    "target": "node-dyn-65",
+    "type": "distribution",
+    "costPerUnit": 6,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-452",
+    "source": "node-dyn-53",
+    "target": "node-dyn-66",
+    "type": "sourcing",
+    "costPerUnit": 7,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-453",
+    "source": "node-dyn-54",
+    "target": "node-dyn-67",
+    "type": "distribution",
+    "costPerUnit": 8,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-454",
+    "source": "node-dyn-55",
+    "target": "node-dyn-68",
+    "type": "sourcing",
+    "costPerUnit": 9,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-455",
+    "source": "node-dyn-56",
+    "target": "node-dyn-69",
+    "type": "distribution",
+    "costPerUnit": 10,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-456",
+    "source": "node-dyn-57",
+    "target": "node-dyn-70",
+    "type": "sourcing",
+    "costPerUnit": 11,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-457",
+    "source": "node-dyn-58",
+    "target": "node-dyn-71",
+    "type": "distribution",
+    "costPerUnit": 12,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-458",
+    "source": "node-dyn-59",
+    "target": "node-dyn-72",
+    "type": "sourcing",
+    "costPerUnit": 13,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-459",
+    "source": "node-dyn-60",
+    "target": "node-dyn-73",
+    "type": "distribution",
+    "costPerUnit": 14,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-460",
+    "source": "node-dyn-61",
+    "target": "node-dyn-74",
+    "type": "sourcing",
+    "costPerUnit": 15,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-461",
+    "source": "node-dyn-62",
+    "target": "node-dyn-75",
+    "type": "distribution",
+    "costPerUnit": 16,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-462",
+    "source": "node-dyn-63",
+    "target": "node-dyn-76",
+    "type": "sourcing",
+    "costPerUnit": 17,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-463",
+    "source": "node-dyn-64",
+    "target": "node-dyn-77",
+    "type": "distribution",
+    "costPerUnit": 18,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-464",
+    "source": "node-dyn-65",
+    "target": "node-dyn-78",
+    "type": "sourcing",
+    "costPerUnit": 19,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-465",
+    "source": "node-dyn-66",
+    "target": "node-dyn-79",
+    "type": "distribution",
+    "costPerUnit": 20,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-466",
+    "source": "node-dyn-67",
+    "target": "node-dyn-80",
+    "type": "sourcing",
+    "costPerUnit": 21,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-467",
+    "source": "node-dyn-68",
+    "target": "node-dyn-81",
+    "type": "distribution",
+    "costPerUnit": 22,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-468",
+    "source": "node-dyn-69",
+    "target": "node-dyn-82",
+    "type": "sourcing",
+    "costPerUnit": 23,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-469",
+    "source": "node-dyn-70",
+    "target": "node-dyn-83",
+    "type": "distribution",
+    "costPerUnit": 24,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-470",
+    "source": "node-dyn-71",
+    "target": "node-dyn-84",
+    "type": "sourcing",
+    "costPerUnit": 25,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-471",
+    "source": "node-dyn-72",
+    "target": "node-dyn-85",
+    "type": "distribution",
+    "costPerUnit": 26,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-472",
+    "source": "node-dyn-73",
+    "target": "node-dyn-86",
+    "type": "sourcing",
+    "costPerUnit": 27,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-473",
+    "source": "node-dyn-74",
+    "target": "node-dyn-87",
+    "type": "distribution",
+    "costPerUnit": 28,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-474",
+    "source": "node-dyn-75",
+    "target": "node-dyn-88",
+    "type": "sourcing",
+    "costPerUnit": 29,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-475",
+    "source": "node-dyn-76",
+    "target": "node-dyn-89",
+    "type": "distribution",
+    "costPerUnit": 30,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-476",
+    "source": "node-dyn-77",
+    "target": "node-dyn-90",
+    "type": "sourcing",
+    "costPerUnit": 31,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-477",
+    "source": "node-dyn-78",
+    "target": "node-dyn-91",
+    "type": "distribution",
+    "costPerUnit": 32,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-478",
+    "source": "node-dyn-79",
+    "target": "node-dyn-92",
+    "type": "sourcing",
+    "costPerUnit": 33,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-479",
+    "source": "node-dyn-80",
+    "target": "node-dyn-93",
+    "type": "distribution",
+    "costPerUnit": 34,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-480",
+    "source": "node-dyn-81",
+    "target": "node-dyn-94",
+    "type": "sourcing",
+    "costPerUnit": 35,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-481",
+    "source": "node-dyn-82",
+    "target": "node-dyn-95",
+    "type": "distribution",
+    "costPerUnit": 36,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-482",
+    "source": "node-dyn-83",
+    "target": "node-dyn-96",
+    "type": "sourcing",
+    "costPerUnit": 37,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-483",
+    "source": "node-dyn-84",
+    "target": "node-dyn-97",
+    "type": "distribution",
+    "costPerUnit": 38,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-484",
+    "source": "node-dyn-85",
+    "target": "node-dyn-98",
+    "type": "sourcing",
+    "costPerUnit": 39,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-485",
+    "source": "node-dyn-86",
+    "target": "node-dyn-99",
+    "type": "distribution",
+    "costPerUnit": 40,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-486",
+    "source": "node-dyn-87",
+    "target": "node-dyn-100",
+    "type": "sourcing",
+    "costPerUnit": 41,
+    "transitTimeDays": 7,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-487",
+    "source": "node-dyn-88",
+    "target": "node-dyn-101",
+    "type": "distribution",
+    "costPerUnit": 42,
+    "transitTimeDays": 8,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-488",
+    "source": "node-dyn-89",
+    "target": "node-dyn-102",
+    "type": "sourcing",
+    "costPerUnit": 43,
+    "transitTimeDays": 9,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-489",
+    "source": "node-dyn-90",
+    "target": "node-dyn-103",
+    "type": "distribution",
+    "costPerUnit": 44,
+    "transitTimeDays": 10,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-490",
+    "source": "node-dyn-91",
+    "target": "node-dyn-104",
+    "type": "sourcing",
+    "costPerUnit": 45,
+    "transitTimeDays": 11,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-491",
+    "source": "node-dyn-92",
+    "target": "node-dyn-105",
+    "type": "distribution",
+    "costPerUnit": 46,
+    "transitTimeDays": 12,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-492",
+    "source": "node-dyn-93",
+    "target": "node-dyn-106",
+    "type": "sourcing",
+    "costPerUnit": 47,
+    "transitTimeDays": 13,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-493",
+    "source": "node-dyn-94",
+    "target": "node-dyn-107",
+    "type": "distribution",
+    "costPerUnit": 48,
+    "transitTimeDays": 14,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-494",
+    "source": "node-dyn-95",
+    "target": "node-dyn-108",
+    "type": "sourcing",
+    "costPerUnit": 49,
+    "transitTimeDays": 15,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-495",
+    "source": "node-dyn-96",
+    "target": "node-dyn-109",
+    "type": "distribution",
+    "costPerUnit": 50,
+    "transitTimeDays": 1,
+    "mode": "ocean"
+  },
+  {
+    "id": "lane-dyn-496",
+    "source": "node-dyn-97",
+    "target": "node-dyn-110",
+    "type": "sourcing",
+    "costPerUnit": 51,
+    "transitTimeDays": 2,
+    "mode": "air"
+  },
+  {
+    "id": "lane-dyn-497",
+    "source": "node-dyn-98",
+    "target": "node-dyn-111",
+    "type": "distribution",
+    "costPerUnit": 52,
+    "transitTimeDays": 3,
+    "mode": "road"
+  },
+  {
+    "id": "lane-dyn-498",
+    "source": "node-dyn-99",
+    "target": "node-dyn-112",
+    "type": "sourcing",
+    "costPerUnit": 53,
+    "transitTimeDays": 4,
+    "mode": "rail"
+  },
+  {
+    "id": "lane-dyn-499",
+    "source": "node-dyn-100",
+    "target": "node-dyn-113",
+    "type": "distribution",
+    "costPerUnit": 54,
+    "transitTimeDays": 5,
+    "mode": "feed"
+  },
+  {
+    "id": "lane-dyn-500",
+    "source": "node-dyn-101",
+    "target": "node-dyn-114",
+    "type": "sourcing",
+    "costPerUnit": 5,
+    "transitTimeDays": 6,
+    "mode": "ocean"
+  }
+]

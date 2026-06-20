@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fc-b-0",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-06-19",
+    "quantity": 250,
+    "confidence": 0.85,
+    "baseline": 240
+  },
+  {
+    "id": "fc-b-1",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-06-26",
+    "quantity": 274,
+    "confidence": 0.83,
+    "baseline": 259
+  },
+  {
+    "id": "fc-b-2",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-07-03",
+    "quantity": 292,
+    "confidence": 0.8099999999999999,
+    "baseline": 274
+  },
+  {
+    "id": "fc-b-3",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-07-10",
+    "quantity": 300,
+    "confidence": 0.79,
+    "baseline": 280
+  },
+  {
+    "id": "fc-b-4",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-07-17",
+    "quantity": 295,
+    "confidence": 0.77,
+    "baseline": 276
+  },
+  {
+    "id": "fc-b-5",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-07-24",
+    "quantity": 280,
+    "confidence": 0.75,
+    "baseline": 264
+  },
+  {
+    "id": "fc-b-6",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-07-31",
+    "quantity": 257,
+    "confidence": 0.73,
+    "baseline": 246
+  },
+  {
+    "id": "fc-b-7",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-08-07",
+    "quantity": 232,
+    "confidence": 0.71,
+    "baseline": 226
+  },
+  {
+    "id": "fc-b-8",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-08-14",
+    "quantity": 212,
+    "confidence": 0.69,
+    "baseline": 210
+  },
+  {
+    "id": "fc-b-9",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-08-21",
+    "quantity": 201,
+    "confidence": 0.6699999999999999,
+    "baseline": 201
+  },
+  {
+    "id": "fc-b-10",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-08-28",
+    "quantity": 202,
+    "confidence": 0.6499999999999999,
+    "baseline": 202
+  },
+  {
+    "id": "fc-b-11",
+    "sku": "SKU-AP-BATTERY",
+    "nodeId": "dc-lax",
+    "bucket": "weekly",
+    "startDate": "2026-09-04",
+    "quantity": 215,
+    "confidence": 0.63,
+    "baseline": 212
+  }
+]

@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 52,
+  "totalBatches": 4,
+  "exportsByPath": {
+    ".understand-anything/.understandignore": [],
+    "backend/agent_bus.js": [
+      "AgentMessageBus"
+    ],
+    "backend/co_planning.js": [
+      "ZeroTrustCoPlanningGate",
+      "zeroTrustCoPlanningGateInstance"
+    ],
+    "backend/db_bitemporal.js": [
+      "BitemporalLedger",
+      "bitemporalLedgerInstance"
+    ],
+    "backend/db.js": [
+      "TransactionalDatabase",
+      "dbInstance"
+    ],
+    "backend/financials.js": [
+      "runSOPFinancialOptimization"
+    ],
+    "backend/gateway.js": [
+      "IngestionGateway"
+    ],
+    "backend/job_shop_scheduler.js": [
+      "JobShopScheduler",
+      "jobShopSchedulerInstance"
+    ],
+    "backend/mcp_server.js": [
+      "McpServerRouter",
+      "mcpServerRouterInstance"
+    ],
+    "backend/post_game.js": [
+      "PostGameAnalysisEngine"
+    ],
+    "backend/scenario_compiler.js": [
+      "compileNaturalLanguageScenario"
+    ],
+    "backend/server.js": [],
+    "backend/solvers.js": [
+      "runMRP",
+      "runRCCP",
+      "optimizeSafetyStock",
+      "checkATP"
+    ],
+    "backend/state.js": [
+      "SCMState"
+    ],
+    "backend/test_suite.js": [],
+    "frontend/postcss.config.js": [],
+    "frontend/src/App.jsx": [
+      "App"
+    ],
+    "frontend/src/main.jsx": [],
+    "frontend/tailwind.config.js": [],
+    "frontend/vite.config.js": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "MERIDIAN_SCM_PRD.md",
+          "language": "markdown",
+          "sizeLines": 535,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 76,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "package.json",
+          "language": "json",
+          "sizeLines": 22,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "MERIDIAN_SCM_PRD.md": [],
+        "README.md": [],
+        "package.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "backend/db_store/actualExecutions.json",
+          "language": "json",
+          "sizeLines": 23,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/agentLogs.json",
+          "language": "json",
+          "sizeLines": 2101,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/bitemporal_ledger.json",
+          "language": "json",
+          "sizeLines": 41,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/boms.json",
+          "language": "json",
+          "sizeLines": 28050,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/capacityProfiles.json",
+          "language": "json",
+          "sizeLines": 0,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/commsLogs.json",
+          "language": "json",
+          "sizeLines": 1351,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/customerOrders.json",
+          "language": "json",
+          "sizeLines": 51,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/edges.json",
+          "language": "json",
+          "sizeLines": 4654,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/forecasts.json",
+          "language": "json",
+          "sizeLines": 121,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/integrationConflicts.json",
+          "language": "json",
+          "sizeLines": 14,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/integrationMappings.json",
+          "language": "json",
+          "sizeLines": 23,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/integrationQuarantine.json",
+          "language": "json",
+          "sizeLines": 195,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/integrationSagas.json",
+          "language": "json",
+          "sizeLines": 16936,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/items.json",
+          "language": "json",
+          "sizeLines": 93067,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/laborPools.json",
+          "language": "json",
+          "sizeLines": 15,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/mcpConnections.json",
+          "language": "json",
+          "sizeLines": 35,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/nodes.json",
+          "language": "json",
+          "sizeLines": 8633,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/overrideEvents.json",
+          "language": "json",
+          "sizeLines": 0,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/productionOrders.json",
+          "language": "json",
+          "sizeLines": 21,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/purchaseOrders.json",
+          "language": "json",
+          "sizeLines": 6920,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "backend/db_store/actualExecutions.json": [],
+        "backend/db_store/agentLogs.json": [],
+        "backend/db_store/bitemporal_ledger.json": [],
+        "backend/db_store/boms.json": [],
+        "backend/db_store/capacityProfiles.json": [],
+        "backend/db_store/commsLogs.json": [],
+        "backend/db_store/customerOrders.json": [],
+        "backend/db_store/edges.json": [],
+        "backend/db_store/forecasts.json": [],
+        "backend/db_store/integrationConflicts.json": [],
+        "backend/db_store/integrationMappings.json": [],
+        "backend/db_store/integrationQuarantine.json": [],
+        "backend/db_store/integrationSagas.json": [],
+        "backend/db_store/items.json": [],
+        "backend/db_store/laborPools.json": [],
+        "backend/db_store/mcpConnections.json": [],
+        "backend/db_store/nodes.json": [],
+        "backend/db_store/overrideEvents.json": [],
+        "backend/db_store/productionOrders.json": [],
+        "backend/db_store/purchaseOrders.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "backend/db_store/scenarios.json",
+          "language": "json",
+          "sizeLines": 3476099,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/stockPositions.json",
+          "language": "json",
+          "sizeLines": 21085,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/workCenters.json",
+          "language": "json",
+          "sizeLines": 22,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/db_store/zapierWebhooks.json",
+          "language": "json",
+          "sizeLines": 17,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        "backend/db_store/scenarios.json": [],
+        "backend/db_store/stockPositions.json": [],
+        "backend/db_store/workCenters.json": [],
+        "backend/db_store/zapierWebhooks.json": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": ".understand-anything/.understandignore",
+          "language": "unknown",
+          "sizeLines": 40,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".understand-anything/config.json",
+          "language": "json",
+          "sizeLines": 3,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/agent_bus.js",
+          "language": "javascript",
+          "sizeLines": 119,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/co_planning.js",
+          "language": "javascript",
+          "sizeLines": 103,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/db_bitemporal.js",
+          "language": "javascript",
+          "sizeLines": 98,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/db.js",
+          "language": "javascript",
+          "sizeLines": 397,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/financials.js",
+          "language": "javascript",
+          "sizeLines": 127,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/gateway.js",
+          "language": "javascript",
+          "sizeLines": 169,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/job_shop_scheduler.js",
+          "language": "javascript",
+          "sizeLines": 114,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/mcp_server.js",
+          "language": "javascript",
+          "sizeLines": 104,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/package.json",
+          "language": "json",
+          "sizeLines": 20,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/post_game.js",
+          "language": "javascript",
+          "sizeLines": 81,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/scenario_compiler.js",
+          "language": "javascript",
+          "sizeLines": 167,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/server.js",
+          "language": "javascript",
+          "sizeLines": 659,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/solvers.js",
+          "language": "javascript",
+          "sizeLines": 444,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/state.js",
+          "language": "javascript",
+          "sizeLines": 358,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/test_suite.js",
+          "language": "javascript",
+          "sizeLines": 184,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/index.html",
+          "language": "html",
+          "sizeLines": 13,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/package.json",
+          "language": "json",
+          "sizeLines": 28,
+          "fileCategory": "config"
+        },
+        {
+          "path": "frontend/postcss.config.js",
+          "language": "javascript",
+          "sizeLines": 6,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/App.jsx",
+          "language": "javascript",
+          "sizeLines": 2052,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/index.css",
+          "language": "css",
+          "sizeLines": 25,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/src/main.jsx",
+          "language": "javascript",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "language": "javascript",
+          "sizeLines": 11,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/vite.config.js",
+          "language": "javascript",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".understand-anything/.understandignore": [],
+        ".understand-anything/config.json": [],
+        "backend/agent_bus.js": [],
+        "backend/co_planning.js": [],
+        "backend/db_bitemporal.js": [],
+        "backend/db.js": [],
+        "backend/financials.js": [],
+        "backend/gateway.js": [],
+        "backend/job_shop_scheduler.js": [],
+        "backend/mcp_server.js": [],
+        "backend/package.json": [],
+        "backend/post_game.js": [],
+        "backend/scenario_compiler.js": [],
+        "backend/server.js": [],
+        "backend/solvers.js": [],
+        "backend/state.js": [],
+        "backend/test_suite.js": [],
+        "frontend/index.html": [],
+        "frontend/package.json": [],
+        "frontend/postcss.config.js": [],
+        "frontend/src/App.jsx": [],
+        "frontend/src/index.css": [],
+        "frontend/src/main.jsx": [],
+        "frontend/tailwind.config.js": [],
+        "frontend/vite.config.js": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "lab-austin-mech",
+    "nodeId": "plant-austin",
+    "skill": "Mechanical Technicians",
+    "headcount": 45,
+    "averageHourlyCost": 35
+  },
+  {
+    "id": "lab-austin-elec",
+    "nodeId": "plant-austin",
+    "skill": "Electrical Integration Engineers",
+    "headcount": 25,
+    "averageHourlyCost": 55
+  }
+]

@@ -1,0 +1,301 @@
+[
+  {
+    "id": "qr-001",
+    "sourceSystem": "SAP ECC",
+    "entityType": "BOM",
+    "rawPayload": "{\"parent\": \"SKU-AP-BATTERY\", \"component\": \"SUB-CHIP-NONEXISTENT\", \"qty\": 1}",
+    "failureReason": "Referential integrity check failed: component SKU \"SUB-CHIP-NONEXISTENT\" does not exist in master catalog.",
+    "qualityScore": 45,
+    "timestamp": "2026-06-19T07:20:19.669Z",
+    "remediationOptions": [
+      "Create virtual stub item \"SUB-CHIP-NONEXISTENT\" in Catalog",
+      "Ignore record and skip import"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-330552",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 40,
+    "timestamp": "2026-06-19T07:20:19.705Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-d8af12",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 64,
+    "timestamp": "2026-06-19T07:20:37.772Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-aafabb",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 35,
+    "timestamp": "2026-06-19T10:03:45.667Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-e41573",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 45,
+    "timestamp": "2026-06-19T10:04:09.004Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-34b732",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 46,
+    "timestamp": "2026-06-19T10:38:04.739Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-b0119f",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 57,
+    "timestamp": "2026-06-19T10:38:51.679Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-9b8137",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 30,
+    "timestamp": "2026-06-19T10:40:42.064Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-4d50d6",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 30,
+    "timestamp": "2026-06-19T10:41:54.150Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-918047",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 51,
+    "timestamp": "2026-06-19T10:42:33.930Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-359b43",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 43,
+    "timestamp": "2026-06-19T10:42:43.959Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-c80689",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 35,
+    "timestamp": "2026-06-19T10:43:13.628Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-7ede24",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 63,
+    "timestamp": "2026-06-19T10:47:44.383Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-8bd43f",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 56,
+    "timestamp": "2026-06-20T20:41:24.220Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-f577d2",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 32,
+    "timestamp": "2026-06-20T20:41:33.875Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-f1f7f0",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 39,
+    "timestamp": "2026-06-20T20:57:42.359Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-03381b",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 59,
+    "timestamp": "2026-06-20T20:57:48.163Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-17036e",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 50,
+    "timestamp": "2026-06-20T20:57:53.900Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-8cfc97",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 62,
+    "timestamp": "2026-06-20T20:57:59.502Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  },
+  {
+    "id": "qr-auto-efacb1",
+    "sourceSystem": "Test_SAP_ECC_IDoc",
+    "entityType": "STOCK",
+    "rawPayload": "{\"entityType\":\"STOCK\",\"sku\":\"SKU-AP-BATTERY\",\"nodeId\":\"plant-austin\",\"quantity\":-50}",
+    "failureReason": "Constraint violation: Inventory quantities cannot be negative.",
+    "qualityScore": 31,
+    "timestamp": "2026-06-20T20:58:11.633Z",
+    "reremediationOptions": [
+      "Override check and force ingest",
+      "Re-map source values to master entities",
+      "Discard payload"
+    ],
+    "status": "quarantined"
+  }
+]

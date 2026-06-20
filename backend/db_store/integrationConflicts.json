@@ -1,0 +1,15 @@
+[
+  {
+    "id": "cf-001",
+    "entityType": "PurchaseOrder",
+    "entityId": "po-501",
+    "field": "quantity",
+    "meridianValue": 25,
+    "externalValue": 20,
+    "systemType": "SAP ECC",
+    "status": "pending",
+    "resolutionPolicy": "human_resolve",
+    "resolvedValue": null,
+    "timestamp": "2026-06-19T07:20:19.669Z"
+  }
+]

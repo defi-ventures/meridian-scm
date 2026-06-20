@@ -1,0 +1,18 @@
+[
+  {
+    "id": "zap-001",
+    "triggerEvent": "purchase_order.approved",
+    "zapierUrl": "https://hooks.zapier.com/hooks/catch/198273/b742x/",
+    "status": "active",
+    "executionsCount": 24,
+    "lastTriggered": "2026-06-19T07:20:19.668Z"
+  },
+  {
+    "id": "zap-002",
+    "triggerEvent": "anomaly.critical_alert",
+    "zapierUrl": "https://hooks.zapier.com/hooks/catch/198273/c819y/",
+    "status": "active",
+    "executionsCount": 3,
+    "lastTriggered": "2026-06-19T07:20:19.669Z"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "wc-battery-assy-austin",
+    "nodeId": "plant-austin",
+    "name": "Battery Assembly Line Alpha",
+    "capacityHrsPerWeek": 120,
+    "efficiency": 0.95
+  },
+  {
+    "id": "wc-server-mount-austin",
+    "nodeId": "plant-austin",
+    "name": "Server Integration Bay A",
+    "capacityHrsPerWeek": 168,
+    "efficiency": 0.98
+  },
+  {
+    "id": "wc-battery-assy-berlin",
+    "nodeId": "plant-berlin",
+    "name": "Battery Assembly Line Beta",
+    "capacityHrsPerWeek": 80,
+    "efficiency": 0.9
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "wo-301",
+    "plantId": "plant-austin",
+    "sku": "SKU-AP-BATTERY",
+    "quantity": 100,
+    "workCenterId": "wc-battery-assy-austin",
+    "startDate": "2026-06-18",
+    "endDate": "2026-06-22",
+    "status": "running"
+  },
+  {
+    "id": "wo-302",
+    "plantId": "plant-austin",
+    "sku": "SKU-AP-SERVER",
+    "quantity": 25,
+    "workCenterId": "wc-server-mount-austin",
+    "startDate": "2026-06-19",
+    "endDate": "2026-06-26",
+    "status": "scheduled"
+  }
+]

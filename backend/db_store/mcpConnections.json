@@ -1,0 +1,36 @@
+[
+  {
+    "id": "mcp-001",
+    "name": "SAP IDoc MCP Server",
+    "url": "http://localhost:8081/mcp",
+    "status": "connected",
+    "tools": [
+      "sap.read_materials",
+      "sap.create_purchase_order",
+      "sap.verify_inventory"
+    ],
+    "pingMs": 12
+  },
+  {
+    "id": "mcp-002",
+    "name": "Halo CRM MCP Gateway",
+    "url": "https://mcp.halo.com/v1",
+    "status": "connected",
+    "tools": [
+      "halo.get_customer_tickets",
+      "halo.update_order_status"
+    ],
+    "pingMs": 45
+  },
+  {
+    "id": "mcp-003",
+    "name": "Andean Lithium Collaborative Portal",
+    "url": "https://mcp.andeanlithium.cl",
+    "status": "disconnected",
+    "tools": [
+      "andean.get_shipping_vessels",
+      "andean.post_joint_forecast"
+    ],
+    "pingMs": null
+  }
+]
